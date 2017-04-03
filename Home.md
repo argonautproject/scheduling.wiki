@@ -15,6 +15,7 @@ Support basic patient and provider access to a provider's calendar and appointme
 
 ## Timeline
 
+![timeline](https://github.com/argonautproject/scheduling/blob/master/meeting-notes/Screen%20Shot%202017-04-03%20at%2011.08.16%20AM.png)
 
 ## Meetings Notes
 
