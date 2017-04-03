@@ -22,7 +22,7 @@ Meeting agenda and notes are archived [here](https://github.com/argonautproject/
 
 ## Issues
 
-Issues will be listed and tracked on this Github repository site [here]().
+Issues will be listed and tracked on this Github repository site [here](https://github.com/argonautproject/scheduling/issues).
 
 
 
