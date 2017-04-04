@@ -21,6 +21,11 @@ Support basic patient and provider access to a provider's calendar and appointme
 
 Meeting agenda and notes are archived [here](https://github.com/argonautproject/scheduling/tree/master/meeting-notes)
 
+## Other projects/Standards
+
+[HSSP Medical Scheduling Project](http://hssp.wikispaces.com/scheduling)
+[iCalendar]( http://www.ietf.org/rfc/rfc2445.txt)
+
 ## Issues
 
 Issues will be listed and tracked on this Github repository site [here](https://github.com/argonautproject/scheduling/issues).
