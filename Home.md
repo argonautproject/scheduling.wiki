@@ -29,9 +29,9 @@ Meeting agenda and notes are archived [here](https://github.com/argonautproject/
    - [Design Decisions](https://nhsconnect.github.io/gpconnect/tag_design.html)
 
 ## Interaction Diagram
-(Courtesy [Cooper Thompson](cooper@epic.com) Epic Systems Corporation)
 
-(coming soon)
+(Courtesy [Cooper Thompson](cooper@epic.com) Epic Systems Corporation)
+![Image Diagram](https://github.com/argonautproject/scheduling/blob/master/meeting-notes/Argonaut%20FHIR%20Scheduling%20Interaction%20Diagram.pdf)
  
 ## Roughed out Appointment.$find operation
 (Courtesy [Cooper Thompson](cooper@epic.com) Epic Systems Corporation)
