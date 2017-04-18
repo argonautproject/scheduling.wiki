@@ -28,6 +28,16 @@ Meeting agenda and notes are archived [here](https://github.com/argonautproject/
 - [NHS GP Connect](https://nhsconnect.github.io/gpconnect/appointments_use_case_book_an_appointment.html)
    - [Design Decisions](https://nhsconnect.github.io/gpconnect/tag_design.html)
 
+## Interaction Diagram (Courtesy [Cooper Thompson](cooper@epic.com) Epic Systems Corporation)
+
+(coming soon)
+ 
+## Roughed out Appointment.$find operation (Courtesy [Cooper Thompson](cooper@epic.com) Epic Systems Corporation)
+
+[Appointment.$find operation](https://simplifier.net/Scheduling/Appointment-find)
+
+
+
 ## Issues
 
 Issues will be listed and tracked on this Github repository site [here](https://github.com/argonautproject/scheduling/issues).
