@@ -31,7 +31,7 @@ Meeting agenda and notes are archived [here](https://github.com/argonautproject/
 ## Interaction Diagram
 
 (Courtesy [Cooper Thompson](cooper@epic.com) Epic Systems Corporation)
-![Image Diagram](https://github.com/argonautproject/scheduling/blob/master/meeting-notes/Argonaut%20FHIR%20Scheduling%20Interaction%20Diagram.pdf)
+![Interaction Diagram](https://github.com/argonautproject/scheduling/blob/master/meeting-notes/Screen%20Shot%202017-04-18%20at%2011.33.20%20AM.png)
  
 ## Roughed out Appointment.$find operation
 (Courtesy [Cooper Thompson](cooper@epic.com) Epic Systems Corporation)
