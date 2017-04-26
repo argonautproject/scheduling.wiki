@@ -20,6 +20,8 @@ Support basic patient and provider access to a provider's calendar and appointme
 ## Meetings Notes
 
 Meeting agenda and notes are archived [here](https://github.com/argonautproject/scheduling/tree/master/meeting-notes)
+Also slides available for comment here:
+[20170426Meeting](https://docs.google.com/presentation/d/1DytL8LkKqt25i5SerqbWgPOh1oQxDPYQB-cDc31qNos/edit?usp=sharing)
 
 ## Other projects/Standards
 
