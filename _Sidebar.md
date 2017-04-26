@@ -5,6 +5,6 @@
 * Contribute or log an issue to the [Argonaut Scheduling on Github](https://github.com/argonautproject/scheduling/issues)
 
 ### Phases
-* [Phase 1](https://github.com/argonautproject/scheduling/wiki/Phase-1)
+* [Use Cases](https://github.com/argonautproject/scheduling/wiki/use-cases)
 * Phase 2
 * Future
