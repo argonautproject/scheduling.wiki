@@ -16,5 +16,6 @@ Name| Organization | Email | Github | Zulip |
 |Sean Patenuade|Meditech|spatenaude@meditech.com
 |Lawrence O'Toole |Meditech|lotoole@meditech.com
 |Mike Cordeiro|Meditech |mcordeiro@meditech.com
-
-
+|Christine M. Raine|Partners|CRAINE@partners.org
+||Partners|pmar@partners.org
+||Partners|ccuster@partners.org
