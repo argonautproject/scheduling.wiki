@@ -8,10 +8,6 @@ FHIR SME and Facilitator: [Eric Haas](ehaas@healthedatainc.com)
 
 FHIR SME and Facilitator: [Brett Marquard](brett@riverrockassociates.com)
 
-## Participants
-
-
-
 
 ## Scope of Work
 
