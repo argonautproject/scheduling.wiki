@@ -1,6 +1,6 @@
 If you are participating in the Argonaut CDS Hooks project, please add your name/organization here.
 
-### EHR Participants
+### Participants
 
 Name| Organization | Email | Github | Zulip |
 | --- | ---- | ----- | ------ | ----- |
