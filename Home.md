@@ -13,6 +13,22 @@ FHIR SME and Facilitator: [Brett Marquard](brett@riverrockassociates.com)
 
 Support basic patient and provider access to a provider's calendar and appointment requests including APIs and guidance.
 
+-  Based on FHIR R3 Standard
+-  "Base"  patient scope:
+   - Support basic patient access to a provider's calendar and appointment requests. APIs and guidance:
+   - Retrieve existing patient appointments
+   - Search a provider's schedule for an open appointment*
+   - Request an appointment
+   - Amend an appointment 
+   - Cancel or reschedule an appointment 
+
+-  "Base"  provider scope: (provider  =  individual, organization, healthcare service)
+   - Support basic provider access to a provider's calendar and appointment requests. APIs and guidance for 
+   - Same functionality as patient appointments
+   - Provider scheduling on behalf of patient
+   - + Retrieve their existing appointments for all patients
+
+
 ## Timeline
 
 ![timeline](https://github.com/argonautproject/scheduling/blob/master/meeting-notes/Screen%20Shot%202017-04-03%20at%2011.08.16%20AM.png)
