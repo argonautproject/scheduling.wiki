@@ -16,21 +16,21 @@ Support basic patient and provider access to a provider's calendar and appointme
 -  Based on FHIR R3 Standard
 
 -  "Base"  patient scope:
-   - For existing patients *and* new patients support basic patient access to a provider's calendar and appointment requests. APIs and guidanc for:
-     - Retrieve existing patient appointments
-     - Search a *provider/specialty* schedule for an open appointment
+   - For existing patients *and* new patients support basic patient access to a provider's calendar and appointment requests. APIs and guidance for:
+     - Retrieving existing patient appointments
+     - Searching a *provider/specialty* schedule for an open appointment
        -for both primary and specialty care
-     - Search for a *service or procedure* open appointment
+     - Searching for a *service or procedure* open appointment
        -for both primary and specialty care
-     - Request an appointment
-     - Amend an appointment 
-     - Cancel or reschedule an appointment 
+     - Requesting an appointment
+     - Amending an appointment 
+     - Canceling or rescheduling an appointment 
 
 -  "Base"  provider scope: (provider  =  individual, organization, healthcare service)
    - Support basic provider access to a provider's calendar and appointment requests. APIs and guidance for 
      - Same functionality as patient appointments
-     - Provider scheduling on behalf of patient
-     - Retrieve their existing appointments for all patients
+     - Scheduling on behalf of patient
+     - Retrieving their existing appointments for all patients
 
 -  Future Scope
    - Prior approvals
