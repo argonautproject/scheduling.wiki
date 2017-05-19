@@ -25,6 +25,9 @@ Meeting agenda and notes are archived [here](https://github.com/argonautproject/
 Also slides available for comment here:
 
 [20170426Meeting](https://docs.google.com/presentation/d/1DytL8LkKqt25i5SerqbWgPOh1oQxDPYQB-cDc31qNos/edit?usp=sharing)
+[20170503Meeting](https://docs.google.com/presentation/d/1AdF8TqRGN9q_PK8eob5bmtRgcbXetw-XU0_fFaahgdA/edit?usp=sharing)
+[20170518Meeting](https://docs.google.com/presentation/d/1Y5elD8PTK9sRRcRuroliyfFDOfowOoWyHOOcOv_yyx0/edit?usp=sharing)
+[20170531Meeting](https://docs.google.com/presentation/d/1Y5elD8PTK9sRRcRuroliyfFDOfowOoWyHOOcOv_yyx0/edit?usp=sharing)
 
 ## Other projects/Standards
 
