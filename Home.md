@@ -13,7 +13,7 @@ FHIR SME and Facilitator: [Brett Marquard](brett@riverrockassociates.com)
 
 Support basic patient and provider access to a provider's calendar and appointment requests including APIs and guidance.
 
--  Based on FHIR R3 Standard
+-  Based on [FHIR R3 Standard](http://hl7.org/fhir/STU3/index.html)
 
 -  "Base"  patient scope:
    - For existing patients *and* new patients support basic patient access to a provider's calendar and appointment requests. APIs and guidance for:
