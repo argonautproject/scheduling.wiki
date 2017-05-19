@@ -14,10 +14,16 @@ FHIR SME and Facilitator: [Brett Marquard](brett@riverrockassociates.com)
 Support basic patient and provider access to a provider's calendar and appointment requests including APIs and guidance.
 
 -  Based on FHIR R3 Standard
+
 -  "Base"  patient scope:
+   - existing patients
+   - new patients
+   - primary care
+   - specialty care
    - Support basic patient access to a provider's calendar and appointment requests. APIs and guidance:
    - Retrieve existing patient appointments
-   - Search a provider's schedule for an open appointment*
+   - Search a *provider/specialty* schedule for an open appointment
+   - Search for a *service or procedure* open appointment
    - Request an appointment
    - Amend an appointment 
    - Cancel or reschedule an appointment 
@@ -26,7 +32,16 @@ Support basic patient and provider access to a provider's calendar and appointme
    - Support basic provider access to a provider's calendar and appointment requests. APIs and guidance for 
    - Same functionality as patient appointments
    - Provider scheduling on behalf of patient
-   - + Retrieve their existing appointments for all patients
+   - Retrieve their existing appointments for all patients
+
+-  Future Scope
+   - Prior approvals
+   - Estimated out of pocket patient costs
+   - Scheduling  physical (rooms, modalities, etc.) resources
+   - Initiating Transitions of Care
+   - Language support
+   - Scheduling surgery room in one organization with an external provider
+
 
 
 ## Timeline
