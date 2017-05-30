@@ -13,7 +13,7 @@
    - Schedules an appointment with a *provider*
    - Schedules a *procedure or service* with a new health system
 
-https://github.com/argonautproject/scheduling/blob/master/meeting-notes/scenario2a-r2.sequence.png
+![](https://github.com/argonautproject/scheduling/blob/master/meeting-notes/scenario2a-r2.sequence.png)
 
 #### Phase 2 (July) : Scenarios 3 and 4
 
