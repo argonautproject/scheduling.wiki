@@ -67,17 +67,6 @@ Also slides available for comment here:
 - [NHS GP Connect](https://nhsconnect.github.io/gpconnect/appointments_use_case_book_an_appointment.html)
    - [Design Decisions](https://nhsconnect.github.io/gpconnect/tag_design.html)
 
-## Interaction Diagram
-
-(Courtesy [Cooper Thompson](cooper@epic.com) Epic Systems Corporation)
-![Interaction Diagram](https://github.com/argonautproject/scheduling/blob/master/meeting-notes/Screen%20Shot%202017-04-18%20at%2011.33.20%20AM.png)
- 
-## Roughed out Appointment.$find operation
-(Courtesy [Cooper Thompson](cooper@epic.com) Epic Systems Corporation)
-
-[Appointment.$find operation](https://simplifier.net/Scheduling/Appointment-find)
-
-
 
 ## Issues
 
