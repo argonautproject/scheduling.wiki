@@ -1,19 +1,30 @@
 ### Summary
 #### Phase 1 (now) : Scenarios 1 and 2
 
+Assumption: 
+ - Only those specialties/services based on the simple inputs will be available in our initial scope
+   - Simple inputs = available times, location, specialty
+ -Focus for July Sprint
+
+
 1. **Existing patient**
 
    - Schedules an appointment directly with their *provider*
    -  Schedules a *procedure or service* with their health system
+   - uses EHR Portal
 
 ![](https://github.com/argonautproject/scheduling/blob/master/meeting-notes/scenario1a.sequence.png)
 
-1. **New Patient**
+1. **New Patient**  ( can be extended to existing patients too)
 
    - Schedules an appointment with a *provider*
    - Schedules a *procedure or service* with a new health system
+   - uses 3rd party App
+     - Prefetched appointments
+   - open scheduling - no patient registration needed to search for availability
 
-![](https://github.com/argonautproject/scheduling/blob/master/meeting-notes/scenario2a-r2.sequence.png)
+
+![](https://github.com/argonautproject/scheduling/blob/master/meeting-notes/scenario2a.sequence.png)
 
 #### Phase 2 (July) : Scenarios 3 and 4
 
