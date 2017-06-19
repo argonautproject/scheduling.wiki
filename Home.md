@@ -46,16 +46,15 @@ Support basic patient and provider access to a provider's calendar and appointme
 
 ![timeline](https://github.com/argonautproject/scheduling/blob/master/meeting-notes/Screen%20Shot%202017-04-03%20at%2011.08.16%20AM.png)
 
-## [Use Cases](Use-Cases)
+## [Use Cases and Interaction Diagrams](Use-Cases)
+
+## [Operations](Operations)
 
 ## [Meeting Notes](https://github.com/argonautproject/scheduling/wiki/Meeting-Notes)
 
 ## Other projects/Standards
 
-- [HSSP Medical Scheduling Project](http://hssp.wikispaces.com/scheduling)
-- [iCalendar]( http://www.ietf.org/rfc/rfc2445.txt)
-- [NHS GP Connect](https://nhsconnect.github.io/gpconnect/appointments_use_case_book_an_appointment.html)
-   - [Design Decisions](https://nhsconnect.github.io/gpconnect/tag_design.html)
+
 
 ## Issues
 
