@@ -50,11 +50,7 @@ Support basic patient and provider access to a provider's calendar and appointme
 
 ## [Operations](Operations)
 
-## [Meeting Notes](https://github.com/argonautproject/scheduling/wiki/Meeting-Notes)
-
-## Other projects/Standards
-
-
+## [Meeting Notes](Meeting-Notes)
 
 ## Issues
 
