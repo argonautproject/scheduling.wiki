@@ -1,7 +1,7 @@
 ## Proposed Operations:
 
 1. Appointment Availability Search Operation
-   - [Appointment$find](Appointment$find)
+   - [Appointment$find](Operations#appointmentfind)
 1. Appointment booking Operation  (August Sprint ?)
 1. Patient facing Search for Appointment (GET interaction)
 1. Define handling of other outcomes
