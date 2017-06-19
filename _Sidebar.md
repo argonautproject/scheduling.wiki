@@ -1,6 +1,6 @@
 ### [Wiki Home Page](https://github.com/argonautproject/scheduling/wiki)
 
-### [Meeting Notes](https://github.com/argonautproject/scheduling/wiki/Meeting Notes)
+### [Meeting Notes](https://github.com/argonautproject/scheduling/wiki/Meeting-Notes)
 
 ### Get Involved!
 -  Add yourself to the [list of participants](https://github.com/argonautproject/scheduling/wiki/Participants)
