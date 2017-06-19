@@ -2,6 +2,8 @@
 
 ### [Meeting Notes](https://github.com/argonautproject/scheduling/wiki/Meeting-Notes)
 
+### [Other-Projects](https://github.com/argonautproject/scheduling/wiki/Other-Projects)
+
 ### Get Involved!
 -  Add yourself to the [list of participants](https://github.com/argonautproject/scheduling/wiki/Participants)
 -  Chat with us on [Zulip](https://chat.fhir.org/#narrow/stream/argonaut)
@@ -11,5 +13,6 @@
 ### Phases
 - Phase 1
   - [Use Cases](https://github.com/argonautproject/scheduling/wiki/Use-Cases)
+  - [Operations](https://github.com/argonautproject/scheduling/wiki/Operations)
 - Phase 2
 - Future
