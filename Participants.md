@@ -11,11 +11,17 @@ Name| Organization | Email | Github | Zulip |
 |Jenni Syed|Cerner|Jenni.Syed@cerner.com
 |Michelle Miller|Cerner|Michelle.M.Miller@cerner.com
 |Cooper Thompson|Epic|Cooper@epic.com
+|Christopher Schaut|Epic|
+|Ashlee Yilmaz|Epic|
+|Amanda Fahrenbach|Epic|
+|Brian Postlethwaite|Health Telstra|
 |Laura Langford|Intermountain Health|Laura.Heermann@imail.or
 |Stan Huff|Intermountain Health|stan.huff@imail.org
-|Sean Patenuade|Meditech|spatenaude@meditech.com
-|Lawrence O'Toole |Meditech|lotoole@meditech.com
-|Mike Cordeiro|Meditech |mcordeiro@meditech.com
+|Joe Wall|MEDITECH|
+|Sean Patenuade|MEDITECH|spatenaude@meditech.com
+|Lawrence O'Toole |MEDITECH|lotoole@meditech.com
+|Mike Cordeiro|MEDITECH|mcordeiro@meditech.com
 |Christine M. Raine|Partners|CRAINE@partners.org
-||Partners|pmar@partners.org
-||Partners|ccuster@partners.org
+|Perry Mar|Partners|pmar@partners.org
+|Chris Custer|Partners|ccuster@partners.org
+|Tony Confrey|AthenaHealth|tconfrey@athenahealth.com
