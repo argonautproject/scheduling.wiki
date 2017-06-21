@@ -5,6 +5,7 @@ If you are participating in the Argonaut CDS Hooks project, please add your name
 Name| Organization | Email | Github | Zulip |
 | --- | ---- | ----- | ------ | ----- |
 |Hiten Patel|Advisory Board|patelh@advisory.com
+|Dave Elkins|Advisory Board|elkinsd@advisory.com
 |Ricky Bloomfield|Apple|rickybloomfield@apple.com
 |Sean Moore|Apple|sean_moore2@apple.com
 |Drew Torres|Cerner|Drew.Torres@cerner.com
