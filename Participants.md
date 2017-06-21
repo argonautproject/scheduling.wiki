@@ -1,4 +1,4 @@
-If you are participating in the Argonaut CDS Hooks project, please add your name/organization here.
+If you are participating in the Argonaut Scheduling project, please add your name/organization here.
 
 ### Participants
 
