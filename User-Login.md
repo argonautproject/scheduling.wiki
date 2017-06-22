@@ -4,6 +4,6 @@ Details about how a developer can obtain OAuth client credentials (client_id for
 
 | Organization | Contact | Contact Email | Open Endpoint | OAuth Endpoint | Login Details | comments |
 | --- | ---- | ----- | ------ | ----- | ------ | ----- |
-| Cerner |  | | | |
-| Epic | | isaac@epic.com | |  |
+| Cerner | lllllllllllllooooooooooooooonnnnnnnnggggggggggg | lllllllllllllooooooooooooooonnnnnnnnggggggggggg |lllllllllllllooooooooooooooonnnnnnnnggggggggggg | lllllllllllllooooooooooooooonnnnnnnnggggggggggg ||
+| Epic | |  | |  |
 | AthenaHealth |  |  | |  |
