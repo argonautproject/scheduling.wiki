@@ -7,7 +7,7 @@ Assumption:
  -Focus for July Sprint
 
 
-1. **Existing patient**
+##### Scenario 1. **Existing patient**
 
    - Schedules an appointment directly with their *provider*
    -  Schedules a *procedure or service* with their health system
@@ -15,7 +15,7 @@ Assumption:
 
 ![](https://github.com/argonautproject/scheduling/blob/master/meeting-notes/scenario1a.sequence.png)
 
-1. **New Patient**  ( can be extended to existing patients too)
+##### Scenario 2. **New Patient**  ( can be extended to existing patients too)
 
    - Schedules an appointment with a *provider*
    - Schedules a *procedure or service* with a new health system
