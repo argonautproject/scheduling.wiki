@@ -1,17 +1,17 @@
 This wiki page tracks the status of the Argonaut Scheduling Appointment Availability Sprint participants. Steps are listed for both Clientand EHR platforms to prepare their systems. Once a system is ready, clients may test with a partner using the following Test Script and update the testing matrix.
 
-##  Client Appointment$find Readiness
+##  Client Appointment Availability operation Readiness
 This matrix tracks the steps a client must complete prior prior to testing the Appointment$find operation with a EHR:
 
-| Steps/<br>Client | step | step | step | step | step | step |
+| Steps/<br>Client | Implement the Appointment$find operation | Unit Test/Validate | step | step | step | step |
 | --- | ---- |  ---- |  ---- | ---- | ---- | ---- |
 | Apple | | | | | | 
 | Cleint 2 | | | | | |
 
-## EHR Appointment$find Readiness
+## EHR Appointment Availability operation Readiness
 This matrix tracks the steps an EHR platform must complete prior to testing the Appointment$find operation with a client:
 
-| Steps/<br>EHR platform | step | step | step | Exposed non-secured FHIR server | step | step | step |
+| Steps/<br>EHR platform | Implement the Appointment$find operation| Unit Test | step | Exposed non-secured FHIR server | step | step | step |
 | --- | ---- |  ---- |  ---- | ---- | ---- | ---- | ---- |
 | MEDITECH | | | | | |
 | AthenaHealth | | | | | |
