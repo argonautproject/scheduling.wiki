@@ -2,13 +2,50 @@ This wiki page tracks the status of the Argonaut Scheduling Appointment Availabi
 
 (What is a ["Sprint"](What's-a-Sprint%3F))
 
-## Appointment Availability operation Sprint Test Script
+### Appointment Availability Sprint Instructions
 
-### Prerequisites/Fixtures:
-- Sample Schedules for N providers/locations/physical assets (todo: decide how many and how deep)
+#### What we need from you up front!
+
+**Every server shares** in the [Server Table 1](#) and [Login Table](#)
+
+ * Organization name and contact
+ * FHIR endpoint URL
+ * Authorization token(s), which are simple fixed values for now (Note: some servers, including Argonaut's reference server, may need to issue different tokens to different clients for policy reasons)
+
+#### **Every client shares** in the [Client Table](#
+
+ * Organization name and contact
+ * Public demo URL if available
+
+### Prerequisite Test Data
+- Sample Schedules for N providers with Y Specialties at Z locations and N dependent assets (todo: decide how many and how deep)
   - Context for availability search
 
-### 
+### Overview: Appointment Availability Operation
+
+We'll focus on the basics, beginning with 3 scenarios using the FHIR Appointment Availability Operation that every participating server should expose. Participating clients may invoke any of the one scenario depending on their use case.
+
+1. Patient Portal Scenario 1a provider based appointment availability search for an existing patient [Scenario 1](Use-Cases#scenario-1-existing-patient).
+
+   **`GET /Appointment/$find[parameters]`** Retrieve a set of proposed appointments based on the input parameters:
+     - available period
+     - requested provider
+     - patient identifier?
+
+1.  Patient Portal Scenario 1a service or specialty based appointment availability search for an existing patient [Scenario 1](Use-Cases#scenario-1-existing-patient).
+
+   **`GET /Appointment/$find[parameters]`** Retrieve a set of proposed appointments based on the input parameters:
+   - available period
+   - requested provider
+   - specialty or service
+
+1.  Prefetch Scenario 2 based appointment availability for new or existing patient using open scheduling approach.  [Scenario 2](Use-Cases#scenario-2-new-patient)
+
+   **`GET /Appointment/$find[parameters]`** Retrieve a set of proposed appointments based on the input parameters:
+   - available period
+   - specialty or service?
+   - location?
+   -  other?
 
 
 
