@@ -27,27 +27,65 @@ We'll focus on the basics, beginning with 3 scenarios using the FHIR Appointment
 
 1. Patient Portal Scenario 1a provider based appointment availability search for an existing patient [Scenario 1](Use-Cases#scenario-1-existing-patient).
 
-   **`GET /Appointment/$find[parameters]`** Retrieve a set of proposed appointments based on the input parameters:
+   **`GET /Appointment/$find[parameters]`** Retrieve a set of proposed appointments based on the input parameters.
+
+     The following parameters must be supported at a minimum:
      - available period
      - requested provider
      - patient identifier?
+     - other?
 
 1.  Patient Portal Scenario 1a service or specialty based appointment availability search for an existing patient [Scenario 1](Use-Cases#scenario-1-existing-patient).
 
-   **`GET /Appointment/$find[parameters]`** Retrieve a set of proposed appointments based on the input parameters:
-   - available period
-   - requested provider
-   - specialty or service
+     **`GET /Appointment/$find[parameters]`** Retrieve a set of proposed appointments based on the input parameters.
+
+     The following parameters must be supported at a minimum:
+      - available period
+      - requested provider
+      - specialty or service
+      - other?
 
 1.  Prefetch Scenario 2 based appointment availability for new or existing patient using open scheduling approach.  [Scenario 2](Use-Cases#scenario-2-new-patient)
 
-   **`GET /Appointment/$find[parameters]`** Retrieve a set of proposed appointments based on the input parameters:
-   - available period
-   - specialty or service?
-   - location?
-   -  other?
+     **`GET /Appointment/$find[parameters]`** Retrieve a set of proposed appointments based on the input parameters.
+
+     The following parameters must be supported at a minimum:
+      - available period
+      - specialty or service?
+      - location?
+      - other?
+
+For full details, and examples see *The Argonaut Scheduling IG OperationDefinition* [Appointment Availability](http://build.fhir.org/ig/argonautproject/scheduling/operations.html)
+
+#### Notes
+
+### Overview: Authorization see the [SMART App Authorization Guide](http://docs.smarthealthit.org/authorization/)
+
+### Success Criteria for Clients
+
+ - [ ] A client developer has published client details (see above) to the [table].
+
+ - [ ] A client developer has viewed the spreadsheet to obtain configuration details for all servers.
+
+ - [ ] A client is configured to query to a server using a pre-specified authorization token.
+
+ - [ ] A client has connected to a server and fetched available appointments via `GET /Appointment/$find`.
 
 
+### Success Criteria for Servers
+
+
+ - [ ] A server developer has published server details (see above) to the [table](#).
+
+ - [ ] A server has returned valid FHIR Appointment resources via `GET /Appointment/$find`. These resources should be valid according to the [Argonaut Profile appt-output](http://build.fhir.org/ig/argonautproject/scheduling/StructureDefinition-appt-output.html)
+
+ - [ ] A server has exposed an Appointment search endpoint  via `GET /Appointment/$find``, supporting at least the following operation parameters: (todo list)
+
+ - [ ] A server has ensured that every API request includes a valid Authorization token, supplied via:
+
+          Authorization: Bearer {server-specific-token-here}
+
+ - [ ] A server has rejected any unauthorized requests by returning an HTTP `401 Unauthorized` response code.
 
 ##  Client Appointment Availability operation Readiness
 This matrix tracks the steps a client must complete prior prior to testing the Appointment$find operation with a EHR:
