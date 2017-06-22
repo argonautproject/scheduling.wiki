@@ -1,6 +1,6 @@
 We're running a series of "Sprints" with three goals:
 
-1. Ensure we have a chance to battle-test our latest "best practices" in time for MU3
+1. Ensure we have a chance to battle-test our latest Argonaut "best practice" IGs
 2. Help existing Argonaut implementers come up to speed
 3. Provide an easy on-ramp for new Argonaut implementers
 
