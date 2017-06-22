@@ -1,4 +1,4 @@
-This wiki page tracks the status of the Argonaut CDS hooks participants. Steps are listed for both [CDS service](https://github.com/argonautproject/cds-hooks/wiki/Readiness-and-Testing-Matrix#cds-service-readiness) providers and [EHR platforms](https://github.com/argonautproject/cds-hooks/wiki/Readiness-and-Testing-Matrix#ehr-service-readiness) to prepare their systems. Once a system is ready, they may test with a partner and update the [texting matrix](https://github.com/argonautproject/cds-hooks/wiki/Readiness-and-Testing-Matrix#testing-matrix). 
+This wiki page tracks the status of the Argonaut Scheduling Appointment Availability Sprint participants. Steps are listed for both Clientand EHR platforms to prepare their systems. Once a system is ready, clients may test with a partner using the following Test Script and update the testing matrix.
 
 ##  Client Appointment$find Readiness
 This matrix tracks the steps a client must complete prior prior to testing the Appointment$find operation with a EHR:
