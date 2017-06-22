@@ -4,16 +4,16 @@ We're running a series of "Sprints" with three goals:
 2. Help existing Argonaut implementers come up to speed
 3. Provide an easy on-ramp for new Argonaut implementers
 
-# Each Re-Sprint follows a common format
+# Each Sprint follows a common format
 
 ### Sign up
 
-If you're working on a server, please complete the ["servers" tab of the Sprints Spreadsheet](https://docs.google.com/spreadsheets/d/17Tqtl_1iO-zhRfBHpQY7eU0kU_9oHvOx08CGDZIpKUc/edit#gid=0). **You'll need to update the `status` flag to indicate whether you've begun work (or completed work), so clients will know when to start testing.** You'll also share details about how a developer can obtain **OAuth client credentials** (`client_id` for public apps, or a `client_id` and `client_secret` for confidential apps) as well as **user login credentials. The preferred approach is to direct users to a web page where they can complete self-service registration. (If absolutely necessary, you can ask developers to e-mail you directly.)
+If you're working on a ERH FHIR Server, please complete the "servers" table in [Sprints Table](#). You'll also share details about how a developer can obtain **OAuth client credentials** (`client_id` for public apps, or a `client_id` and `client_secret` for confidential apps) as well as **user login credentials. The preferred approach is to direct users to a web page where they can complete self-service registration. (If absolutely necessary, you can ask developers to e-mail you directly.)  For each Sprint you need to complete [progress table](#) to indicate your readiness to participate.
 
-If you're working on a client, please complete the ["clients" tab of the Sprints Spreadsheet](https://docs.google.com/spreadsheets/d/17Tqtl_1iO-zhRfBHpQY7eU0kU_9oHvOx08CGDZIpKUc/edit#gid=1751978861). You'll also need to update the `status` flag to indicate whether you've begun work (or completed work).
+If you're working on a client, please complete the [Sprints Table](#).  For each Sprint you need to complete [progress table](#) to indicate your readiness to participate.
 
 ### Work on your FHIR API implementation
-Each Sprint defines a set of FHIR API objectives. Rather than re-hashing all of the details here, we'll simply point to the [Argonaut Implementation Guide](http://argonautwiki.hl7.org/index.php?title=Implementation_Guide) so you can see what's expected. 
+Each Sprint defines a set of FHIR API objectives. Rather than re-hashing all of the details, we'll simply point to the [Scheduling Guide](#.html) so you can see what's expected.
 
 ### Work on your OAuth implementation
 
