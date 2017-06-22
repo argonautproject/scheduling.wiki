@@ -6,7 +6,7 @@ This matrix tracks the steps a client must complete prior prior to testing the A
 | Steps/<br>Client | Implement the Appointment$find operation | Unit Test/Validate | step | step | step | step |
 | --- | ---- |  ---- |  ---- | ---- | ---- | ---- |
 | Apple | | | | | | 
-| Cleint 2 | | | | | |
+| Client 2 | | | | | |
 
 ## EHR Appointment Availability operation Readiness
 This matrix tracks the steps an EHR platform must complete prior to testing the Appointment$find operation with a client:
@@ -18,6 +18,7 @@ This matrix tracks the steps an EHR platform must complete prior to testing the 
 | Cerner | | | | | |
 | Epic | | | | | |
 
+
 ## Testing Matrix
 This matrix tracks which systems have tested the Appointment$find operation:
 
@@ -27,3 +28,4 @@ This matrix tracks which systems have tested the Appointment$find operation:
 | AthenaHealth | | | | | |
 | Cerner | | | | | |
 | Epic | | | | | |
+| EHR 4 | | | | | |
