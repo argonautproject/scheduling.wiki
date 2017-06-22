@@ -11,6 +11,7 @@
 -  Contribute or log an issue to the [Argonaut Scheduling on Github](https://github.com/argonautproject/scheduling/issues)
 
 ### Sprints
+-  [What's a Sprint?](What's-a-Sprint%ef)
 -  Appointment Availability Sprint [Readiness and Testing Matrix](Appointment-Availability-Sprint-Readiness-and-Testing-Matrix)
 
 
