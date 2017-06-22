@@ -3,7 +3,7 @@ This wiki page tracks the status of the Argonaut Scheduling Appointment Availabi
 ##  Client Appointment$find Readiness
 This matrix tracks the steps a client must complete prior prior to testing the Appointment$find operation with a EHR:
 
-| Steps/<br>Client | step | step | step | step | step | step |step |
+| Steps/<br>Client | step | step | step | step | step | step |
 | --- | ---- |  ---- |  ---- | ---- | ---- | ---- |
 | Evinance | X | | | | | 
 | Lush Group  | X  | | X | X | X | X | 
