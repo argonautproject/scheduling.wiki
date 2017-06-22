@@ -13,7 +13,7 @@
 ### Sprints
 -  [What's a Sprint?](What's-a-Sprint%3F)
 -  [Details about user login (OAuth client credentials)](User-Login)
--  [Appointment Availability Sprint](Appointment-Availability-Sprint-Readiness-and-Testing-Matrix)
+-  [Appointment Availability Sprint](Appointment-Availability-Sprint)
 
 
 ### Phases
