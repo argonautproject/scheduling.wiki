@@ -8,7 +8,7 @@ We're running a series of "Sprints" with three goals:
 
 ### Sign up
 
-If you're working on a ERH FHIR Server, please complete the "servers" table in [Sprints Table](#). You'll also share details about how a developer can obtain **OAuth client credentials** (`client_id` for public apps, or a `client_id` and `client_secret` for confidential apps) as well as **user login credentials. The preferred approach is to direct users to a web page where they can complete self-service registration. (If absolutely necessary, you can ask developers to e-mail you directly.)  For each Sprint you need to complete [progress table](#) to indicate your readiness to participate.
+If you're working on a EHR FHIR Server, please complete the "servers" table in [Sprints Table](#). You'll also share details about how a developer can obtain **OAuth client credentials** (`client_id` for public apps, or a `client_id` and `client_secret` for confidential apps) as well as **user login credentials. The preferred approach is to direct users to a web page where they can complete self-service registration. (If absolutely necessary, you can ask developers to e-mail you directly.)  For each Sprint you need to complete [progress table](#) to indicate your readiness to participate.
 
 If you're working on a client, please complete the [Sprints Table](#).  For each Sprint you need to complete [progress table](#) to indicate your readiness to participate.
 
