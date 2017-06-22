@@ -5,13 +5,8 @@ This matrix tracks the steps a client must complete prior prior to testing the A
 
 | Steps/<br>Client | step | step | step | step | step | step |
 | --- | ---- |  ---- |  ---- | ---- | ---- | ---- |
-| Evinance | X | | | | | 
-| Lush Group  | X  | | X | X | X | X | 
-| Premier Inc | X | X | X | X | Created| X | 
-| HSPC | X | X | | | | 
-| SureScripts |X |X |X |X |X | 
-| Stanson Health | | | | | | 
-| UpToDate WK | | | | | | 
+| Apple | | | | | | 
+| Cleint 2 | | | | | |
 
 ## EHR Appointment$find Readiness
 This matrix tracks the steps an EHR platform must complete prior to testing the Appointment$find operation with a client:
