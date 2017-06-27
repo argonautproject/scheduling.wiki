@@ -36,6 +36,7 @@ We'll focus on the basics, beginning with 3 scenarios using the FHIR Appointment
      - patient identifier?
      - Reason - Type?
      - Reason - Chief Complaint?
+     - Comments
   
 1.  Patient Portal Scenario 1a service or specialty based appointment availability search for an existing patient [Scenario 1](Use-Cases#scenario-1-existing-patient).
 
