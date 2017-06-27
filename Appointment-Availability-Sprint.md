@@ -6,18 +6,18 @@ This wiki page tracks the status of the Argonaut Scheduling Appointment Availabi
 
 #### What we need from you up front!
 
-**Every server shares** in the [Server Table 1](#) and [Login Table](#)
+**Every server shares** in the [Google Spreadsheet](#)
 
  * Organization name and contact
  * FHIR endpoint URL
  * Authorization token(s), which are simple fixed values for now (Note: some servers, including Argonaut's reference server, may need to issue different tokens to different clients for policy reasons)
 
-#### **Every client shares** in the [Client Table](#
+#### **Every client shares** in the [Google Spreadsheet](#)
 
  * Organization name and contact
  * Public demo URL if available
 
-### Prerequisite Test Data
+### Prerequisite Test Data *(Discuss)*
 - Sample Schedules for N providers with Y Specialties at Z locations and N dependent assets (todo: decide how many and how deep)
   - Context for availability search
 
@@ -29,12 +29,14 @@ We'll focus on the basics, beginning with 3 scenarios using the FHIR Appointment
 
    **`GET /Appointment/$find[parameters]`** Retrieve a set of proposed appointments based on the input parameters.
 
-     The following parameters must be supported at a minimum:
+     The following parameters must be supported:
      - available period
      - requested provider
+     - requested location
      - patient identifier?
-     - other?
-
+     - Reason - Type?
+     - Reason - Chief Complaint?
+  
 1.  Patient Portal Scenario 1a service or specialty based appointment availability search for an existing patient [Scenario 1](Use-Cases#scenario-1-existing-patient).
 
      **`GET /Appointment/$find[parameters]`** Retrieve a set of proposed appointments based on the input parameters.
