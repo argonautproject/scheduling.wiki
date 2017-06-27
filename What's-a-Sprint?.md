@@ -15,6 +15,7 @@ If you're working on a client, please complete the [Sprints Table](#).  For each
 ### Work on your FHIR API implementation
 Each Sprint defines a set of FHIR API objectives. Rather than re-hashing all of the details, we'll simply point to the [Scheduling Guide](#.html) so you can see what's expected.
 
+<!--
 ### Work on your OAuth implementation
 
 While we won't break down the OAuth objectives sprint-by-sprint, the expectation is that servers will follow Argonaut's best-practice approach by implementing the OAuth2-based [SMART on FHIR authorization specification](http://docs.smarthealthit.org/authorization). To make this more approachable for new implementers, you can think about handling security in four parts:
@@ -29,3 +30,4 @@ apps in an EHR or portal.
 4. **Single Sign-on**. Using the OAuth2-based OpenID Connect framework for single sign-on, your authorization server can "vouch for" a user's identity. This helps ensure that users don't need to create a new account, with new credentials, for every app they use. This approach to SSO can be used with either of SMART's launch flows.
 
 ---
+-->
