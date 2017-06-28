@@ -8,12 +8,12 @@ We're running a series of "Sprints" with three goals:
 
 ### Sign up
 
-If you're working on a EHR FHIR Server, please complete the "servers" table in [Sprints Table](#). You'll also share details about how a developer can obtain **OAuth client credentials** (`client_id` for public apps, or a `client_id` and `client_secret` for confidential apps) as well as **user login credentials. The preferred approach is to direct users to a web page where they can complete self-service registration. (If absolutely necessary, you can ask developers to e-mail you directly.)  For each Sprint you need to complete [progress table](#) to indicate your readiness to participate.
+If you're working on a EHR FHIR Server, please complete the "servers" tab in the Google [spreadsheet]. <!-- You'll also share details about how a developer can obtain **OAuth client credentials** (`client_id` for public apps, or a `client_id` and `client_secret` for confidential apps) as well as **user login credentials. The preferred approach is to direct users to a web page where they can complete self-service registration. (If absolutely necessary, you can ask developers to e-mail you directly.) --> For each Sprint you need to complete [progress table](#) to indicate your readiness to participate.
 
-If you're working on a client, please complete the [Sprints Table](#).  For each Sprint you need to complete [progress table](#) to indicate your readiness to participate.
+If you're working on a client, please complete the client tab in the Google [spreadsheet].  For each Sprint you need to complete [progress table](#) to indicate your readiness to participate.
 
 ### Work on your FHIR API implementation
-Each Sprint defines a set of FHIR API objectives. Rather than re-hashing all of the details, we'll simply point to the [Scheduling Guide](#.html) so you can see what's expected.
+Each Sprint defines a set of Argonaut Scheduling objectives. Rather than re-hashing all of the details, we'll simply point to the [Scheduling Guide](http://build.fhir.org/ig/argonautproject/scheduling/index.html) so you can see what's expected.
 
 <!--
 ### Work on your OAuth implementation
@@ -31,3 +31,5 @@ apps in an EHR or portal.
 
 ---
 -->
+
+[spreadsheet]: https://docs.google.com/a/healthedatainc.com/spreadsheets/d/1rBTOZ99xcN7Oc-qaq5Ynp0pZpOtG5EOyBtnAehaqSVo/edit?usp=sharing
