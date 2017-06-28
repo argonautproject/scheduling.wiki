@@ -29,7 +29,7 @@ This wiki page tracks the status of the Argonaut Scheduling Appointment Availabi
 We'll focus on the basics, beginning with 3 scenarios using the FHIR Appointment Availability Operation that every participating server should expose. Participating clients may invoke any of the one scenario depending on their use case.
 
 **`POST [base]/Appointment/$availability`** Retrieve a set of proposed appointments based on the input parameters.  
-For full details, and examples see *The Argonaut Scheduling IG OperationDefinition* [Appointment Availability](http://build.fhir.org/ig/argonautproject/scheduling/operations.html).  For background on operations in FHIR refer to the [FHIR Specification](http://build.fhir.org/operations.html)
+For full details, and examples see *The Argonaut Scheduling IG OperationDefinition* [Appointment Availability](http://build.fhir.org/ig/argonautproject/scheduling/operations.html).  For detailed description on FHIR operations refer to the [FHIR Specification](http://build.fhir.org/operations.html).
 
 1. Patient Portal Scenario 1a provider based appointment availability search for an existing patient [Scenario 1](Use-Cases#scenario-1-existing-patient).
 
