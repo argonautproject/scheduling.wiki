@@ -1,4 +1,5 @@
 ## Proposed Operations:
+Refer to the FHIR specification for a discussion of [FHIR operations](http://build.fhir.org/operations.html)
 
 1. Appointment Availability Search Operation
    - [Appointment$find](http://build.fhir.org/ig/argonautproject/scheduling/operations.html)
