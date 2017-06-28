@@ -28,7 +28,8 @@ This wiki page tracks the status of the Argonaut Scheduling Appointment Availabi
 
 We'll focus on the basics, beginning with 3 scenarios using the FHIR Appointment Availability Operation that every participating server should expose. Participating clients may invoke any of the one scenario depending on their use case.
 
-**`POST [base]/Appointment/$availability`** Retrieve a set of proposed appointments based on the input parameters.
+**`POST [base]/Appointment/$availability`** Retrieve a set of proposed appointments based on the input parameters.  
+For full details, and examples see *The Argonaut Scheduling IG OperationDefinition* [Appointment Availability](http://build.fhir.org/ig/argonautproject/scheduling/operations.html)
 
 1. Patient Portal Scenario 1a provider based appointment availability search for an existing patient [Scenario 1](Use-Cases#scenario-1-existing-patient).
 
@@ -64,9 +65,7 @@ We'll focus on the basics, beginning with 3 scenarios using the FHIR Appointment
      - _count search parameter
      - filter by location string
 
-For full details, and examples see *The Argonaut Scheduling IG OperationDefinition* [Appointment Availability](http://build.fhir.org/ig/argonautproject/scheduling/operations.html)
 
-#### Notes
 
 <!--
  ### Overview: Authorization see the [SMART App Authorization Guide](http://docs.smarthealthit.org/authorization/)
@@ -111,7 +110,7 @@ This matrix tracks the steps a client must complete prior prior to testing the A
 This matrix tracks the steps an EHR platform must complete prior to testing the Appointment Availability operation with a client:
 
 | Steps/<br>EHR platform |  step | Implement the Appointment$find operation | step | Validate output  | exposed an Appointment search endpoint | Published endpoint details to spreadsheet |
-| --- | ---- |  ---- |  ---- | ---- | ---- | ---- | ---- |
+| --- | ---- |  ---- |  ---- | ---- | ---- | ---- | 
 | MEDITECH | | | | | |
 | AthenaHealth | | | | | |
 | Cerner | | | | | |
