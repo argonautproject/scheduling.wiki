@@ -17,7 +17,8 @@
 
 ### Phases
 - Phase 1
-  - [Use Cases](https://github.com/argonautproject/scheduling/wiki/Use-Cases)
-  - [Operations](https://github.com/argonautproject/scheduling/wiki/Operations)
+  - [Use Cases](Use-Cases)
+  - [Workflow Overview](Workflow-Overview)
+  - [Operations](Operations)
 - Phase 2
 - Future
