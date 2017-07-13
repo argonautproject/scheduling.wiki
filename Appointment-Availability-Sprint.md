@@ -120,7 +120,7 @@ This matrix tracks the steps an EHR platform must complete prior to testing the 
 ## Testing Matrix
 This matrix tracks which systems have tested the Appointment$find operation:
 
-| Scheduling Client | Client 1 | Client 2 | Client 3 | Client 4 |
+| Scheduling Client |  |  |  |  |
 | --- | ---- | ----- | ------ | ---- |
 | MEDITECH | | | | | |
 | AthenaHealth | | | | | |
