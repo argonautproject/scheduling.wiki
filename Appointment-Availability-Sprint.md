@@ -103,7 +103,7 @@ This matrix tracks the steps a client must complete prior prior to testing the A
 
 | Steps/<br>Client | Published client details to spreadsheet | Implement the Appointment$find operation | step | step  | step | step |
 | --- | ---- |  ---- |  ---- | ---- | ---- | ---- |
-| Apple | | | | | | 
+| Client 1 | | | | | | 
 | Client 2 | | | | | |
 
 ## EHR Appointment Availability operation Readiness
