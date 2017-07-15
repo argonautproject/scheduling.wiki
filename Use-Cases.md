@@ -45,13 +45,14 @@ Storyboard:
 
 Assumptions:
 - New Patient
-- Open scheduling model” where the patient doesn’t need to be registered with the EHR  (e.g. ER visit) to search for an open Appointment.
+- Open scheduling model” where the patient doesn’t need to be registered with the EHR to search for an open Appointment.
 - Login and trust
   - The app has been authorized by the health system
   - Uses *SMART on FHIR* authorization for apps that connect to EHR data.
     - http://docs.smarthealthit.org/authorization/
     - The authorized App does availability search without Server having to “know” the patient.
     - A “patient level authorization” step is required at some point in the workflow in order to create a new account and complete the appointment. ( the technical details for this are out of scope for this project  -i.e., we won’t detail this step but put in as a placeholder)
+- The application "prefetches" available appointments from the EHR.  
 - Alternate workflows are not considered for the initial scope.
 
 [Workflow Overview](Workflow-Overview)
