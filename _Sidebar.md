@@ -21,4 +21,7 @@
   - [Workflow Overview](Workflow-Overview)
   - [Operations](Operations)
 - Phase 2
+  - [Use Cases](Use-CasesP2)
+  - [Workflow Overview](Workflow-Overview)
+  - [Operations](OperationsP2)
 - Future
