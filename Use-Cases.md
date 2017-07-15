@@ -7,11 +7,19 @@ Assumption:
  -Focus for July Sprint
 
 
-##### Scenario 1. **Existing patient**
+##### Scenario 1a: **Existing Patient** schedules directly with their provider
 
-   - Schedules an appointment directly with their *provider*
-   -  Schedules a *procedure or service* with their health system
-   - uses EHR Portal
+This simple scenario serves as an effective means to scale up the complexity toward subsequent scenarios
+
+'''
+Patient: Hal has some severe back pain and wants to see his PCP as soon as possible (today, or tomorrow at the latest).
+Circumstances: Hal has been with his PCP for several years
+'''
+**Assumptions:** 
+- Patient has relationship to health system
+- May use existing portal or 3rd party apps*
+- [Login and trust](#)
+
 
 ![](https://github.com/argonautproject/scheduling/blob/master/meeting-notes/scenario1a.sequence.png)
 
