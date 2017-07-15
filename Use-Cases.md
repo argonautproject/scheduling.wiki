@@ -69,8 +69,6 @@ Assumptions:
 [Interaction Diagram](Scenario-2-interaction-Diagram)
 
 
-![](https://github.com/argonautproject/scheduling/blob/master/meeting-notes/scenario2a.sequence.png)
-
 #### Phase 2 (August) : Scenarios 3 and 4
 
 1. Provider schedules an appointment with a provider on behalf of patient
