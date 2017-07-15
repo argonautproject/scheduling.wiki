@@ -11,7 +11,7 @@ This simple scenario serves as an effective means to scale up the complexity tow
 Storyboard:
 
     Patient: Hal has been with his PCP for several years. Hal has some severe back pain
-             and wants to see his PCP as soon as possible (today, or tomorrow at the latest).
+             and wants to see his PCP, Dr Y, as soon as possible (today, or tomorrow at the latest).
 
 ##### Scenario 1b: **Existing Patient** schedules a service directly with their health care service
 
