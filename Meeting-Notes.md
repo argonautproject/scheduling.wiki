@@ -11,3 +11,4 @@ Also slides available for comment here:
 - [20170608Meeting](https://docs.google.com/presentation/d/1LMOHpw4mDaECP0J4E7HLbCZuSbFDbdYc6KFKBTNc3UM/edit?usp=sharing)
 - [20170615Meeting](https://docs.google.com/presentation/d/1GNnp6tdbc-oE-17gX7uD-Ok7JNhQpmge-NydtfpHDR4/edit?usp=sharing)
 - [20170628Meeting](https://docs.google.com/presentation/d/1FQtHeFuS_aWGoxatFKem4Gf3XohNJ8FkdjhGlv4ShRg/edit?usp=sharing)
+- [20170712Meeting](https://docs.google.com/presentation/d/1Zwv3Lz6GVGjeMbr1cS8Kmm6Dxctbg2aMo64daClzvEo/edit?usp=sharing)
