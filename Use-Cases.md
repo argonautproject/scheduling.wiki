@@ -32,7 +32,7 @@ Assumptions:
 
 [Summary of transaction](#)
 
-[Interaction Diagram](https://github.com/argonautproject/scheduling/blob/master/meeting-notes/scenario1a.sequence.png)
+[Interaction Diagram](Scenario-1-interaction-Diagram)
 
 ##### Scenario 2. **New Patient**  ( can be extended to existing patients too)
 
