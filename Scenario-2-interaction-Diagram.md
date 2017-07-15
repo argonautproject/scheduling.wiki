@@ -1,1 +1,1 @@
-jkl;
+![Scenario 2 interaction Diagram](https://github.com/argonautproject/scheduling/blob/master/meeting-notes/scenario2a.sequence.png)
