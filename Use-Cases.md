@@ -30,7 +30,7 @@ Assumptions:
   - Uses *SMART on FHIR* authorization for apps that connect to EHR data.
     - http://docs.smarthealthit.org/authorization/ 
 
-[Summary of transaction](#)
+[Workflow Overview](Worlflow-Overview)
 
 [Interaction Diagram](Scenario-1-interaction-Diagram)
 
