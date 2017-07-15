@@ -34,13 +34,29 @@ Assumptions:
 
 [Interaction Diagram](Scenario-1-interaction-Diagram)
 
-##### Scenario 2. **New Patient**  ( can be extended to existing patients too)
+##### Scenario 2a. Patient Discovers and Schedules a Service without being in a health system
 
-   - Schedules an appointment with a *provider*
-   - Schedules a *procedure or service* with a new health system
-   - uses 3rd party App
-     - Prefetched appointments
-   - open scheduling - no patient registration needed to search for availability
+In this scenario we have introduced the complexities of a new patient and a consumer facing 3rd party application to schedule the appointment.
+
+Storyboard:
+
+    Patient: Bruce just moved to the area, has a rash.  He wants to set up an appointment with a local 
+            dermatologist as soon as possible (within a week or so).
+
+Assumptions:
+- New Patient
+- Open scheduling model” where the patient doesn’t need to be registered with the EHR  (e.g. ER visit) to search for an open Appointment.
+- Login and trust
+  - The app has been authorized by the health system
+  - Uses *SMART on FHIR* authorization for apps that connect to EHR data.
+    - http://docs.smarthealthit.org/authorization/
+    - The authorized App does availability search without Server having to “know” the patient.
+    - A “patient level authorization” step is required at some point in the workflow in order to create a new account and complete the appointment. ( the technical details for this are out of scope for this project  -i.e., we won’t detail this step but put in as a placeholder)
+- Alternate workflows are not considered for the initial scope.
+
+[Workflow Overview](Workflow-Overview)
+
+[Interaction Diagram](Scenario-2-interaction-Diagram)
 
 
 ![](https://github.com/argonautproject/scheduling/blob/master/meeting-notes/scenario2a.sequence.png)
