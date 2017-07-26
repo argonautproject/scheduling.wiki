@@ -63,12 +63,12 @@ For full details, and examples see *The Argonaut Scheduling IG OperationDefiniti
      - max_number
 
 
-Questions: should we add
+Questions for discussion: 
 
-    - Reason/Indication
-    - Comments
-
-to the operation?
+1. should we add
+   - Reason/Indication
+   - Comments
+   to the operation?
 
 <!--
  ### Overview: Authorization see the [SMART App Authorization Guide](http://docs.smarthealthit.org/authorization/)
