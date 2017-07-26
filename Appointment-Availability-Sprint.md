@@ -22,7 +22,8 @@ This wiki page tracks the status of the Argonaut Scheduling Appointment Availabi
 
 ### Prerequisite Test Data *(Discuss)*
 - Sample Schedules for N providers with Y Specialties at Z locations and N dependent assets (todo: decide how many and how deep)
-  - Context for availability search
+  - As a baseline unit testContext for availability search
+  - Can anybody supply this?
 
 ### Overview: Appointment Availability Operation
 
@@ -33,39 +34,39 @@ For full details, and examples see *The Argonaut Scheduling IG OperationDefiniti
 
 1. Patient Portal Scenario 1a provider based appointment availability search for an existing patient [Scenario 1](Use-Cases#scenario-1-existing-patient).
 
-     The following parameters must be supported ([definition of "Must Support"](http://hl7.org/fhir/us/core/guidance.html#must-support)):
+     All the input parameters must be supported ([definition of "Must Support"](http://hl7.org/fhir/us/core/guidance.html#must-support)):
      - available period
+     - appt-type
      - requested provider
-     - patient identifier?
-     - Reason - Type?
-     - Reason - Chief Complaint?
-     - Comments
-     - _count search parameter
+     - location
+     - max_number
+
  
 1.  Patient Portal Scenario 1a service or specialty based appointment availability search for an existing patient [Scenario 1](Use-Cases#scenario-1-existing-patient).
 
-     - available period
-     - requested service
-     - requested specialty
-     - requested HealthcareService
-     - patient identifier?
-     - Reason - Type?
-     - Reason - Chief Complaint?
-     - Comments
-     - _count search parameter
+    - available period
+    - appt-type
+    - specialty
+    - service
+    - location
+    - max_number
 
-1.  Prefetch Scenario 2 based appointment availability for new or existing patient using open scheduling approach.  [Scenario 2](Use-Cases#scenario-2-new-patient)
+1.  Prefetch Scenario 2a and 2b based appointment availability for new or existing patient using open scheduling approach.  [Scenario 2](Use-Cases#scenario-2-new-patient)
 
      The following parameters must be supported at a minimum:
      - available period
-     - requested service
-     - requested specialty
-     - requested HealthcareService
-     - Comments
-     - _count search parameter
-     - filter by location string
+     - appt-type
+     - specialty
+     - service
+     - location
+     - patient
+     - max_number
 
 
+Questions: should we add
+    - Reason/Indication
+    - Comments
+to the operation?
 
 <!--
  ### Overview: Authorization see the [SMART App Authorization Guide](http://docs.smarthealthit.org/authorization/)
