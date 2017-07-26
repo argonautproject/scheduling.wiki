@@ -64,8 +64,10 @@ For full details, and examples see *The Argonaut Scheduling IG OperationDefiniti
 
 
 Questions: should we add
+
     - Reason/Indication
     - Comments
+
 to the operation?
 
 <!--
