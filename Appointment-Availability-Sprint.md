@@ -4,6 +4,8 @@ This wiki page tracks the status of the Argonaut Scheduling Appointment Availabi
 
 ### Appointment Availability Sprint Instructions
 
+NOTE: THIS SPRINT IS BASED UPON [FHIR STU3 (Version 3.0.1)](http://hl7.org/fhir/STU3/index.html)
+
 #### What we need from you up front!
 
 **Every server shares** in the Google [spreadsheet]
