@@ -28,7 +28,7 @@ This [spreadsheet](https://docs.google.com/a/healthedatainc.com/spreadsheets/d/1
 
 ### Overview: Appointment Availability Operation
 
-We'll focus on the basics, beginning with 3 scenarios using the FHIR Appointment Availability Operation that every participating server should expose. Participating clients may invoke any of the one scenario depending on their use case.
+We'll focus on the basics, beginning with 3 scenarios using the example data and the FHIR Appointment Availability Operation that every participating server should expose. Participating clients may invoke any of the one scenario depending on their use case.
 
 **`POST [base]/Appointment/$availability`** Retrieve a set of proposed appointments based on the input parameters.  
 For full details, and examples see *The Argonaut Scheduling IG OperationDefinition* [Appointment Availability](http://build.fhir.org/ig/argonautproject/scheduling/operations.html).  For detailed description on FHIR operations refer to the [FHIR Specification](http://build.fhir.org/operations.html).
