@@ -4,7 +4,7 @@ This wiki page tracks the status of the Argonaut Scheduling Appointment Availabi
 
 ### Appointment Availability Sprint Instructions
 
-NOTE: THIS SPRINT IS BASED UPON [FHIR STU3 (Version 3.0.1)](http://hl7.org/fhir/STU3/index.html)
+Remember this Sprint is based on [FHIR STU3 (Version 3.0.1)](http://hl7.org/fhir/STU3/index.html)
 
 #### What we need from you up front!
 
@@ -12,7 +12,7 @@ NOTE: THIS SPRINT IS BASED UPON [FHIR STU3 (Version 3.0.1)](http://hl7.org/fhir/
 
  * Organization name and contact
  * FHIR endpoint URL - assuming open endpoints for this first sprint
-   **NOTE: THIS SPRINT IS BASED UPON [FHIR STU3 (Version 3.0.1)](http://hl7.org/fhir/STU3/index.html)
+
  <!--
 * Authorization token(s), which are simple fixed values for now (Note: some servers, including Argonaut's reference server, may need to issue different tokens to different clients for policy reasons)
 -->
@@ -22,10 +22,9 @@ NOTE: THIS SPRINT IS BASED UPON [FHIR STU3 (Version 3.0.1)](http://hl7.org/fhir/
  * Organization name and contact
  * Public demo URL if available
 
-### Prerequisite Test Data *(Discuss)*
-- Sample Schedules for N providers with Y Specialties at Z locations and N dependent assets (todo: decide how many and how deep)
-  - As a baseline unit testContext for availability search
-  - Can anybody supply this?
+### Prerequisite Test Data
+
+This [spreadsheet](https://docs.google.com/a/healthedatainc.com/spreadsheets/d/1Ye_J75cSdYZZLmQ8GcHsPZY1q167dw_adsZlsrObQE0/edit?usp=sharing) contains sample schedules for providers, specialties, locations to use as a simple baseline unit test for availability search.  This data can be modified to increase the complexity of the operation or alternative data can be used as well.
 
 ### Overview: Appointment Availability Operation
 
