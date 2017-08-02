@@ -2,14 +2,13 @@
 Refer to the FHIR specification for a discussion of [FHIR operations](http://build.fhir.org/operations.html)
 
 
-1. Appointment Availability Search Operation
+### Appointment Availability Search Operation
    - [Appointment$find](http://build.fhir.org/ig/argonautproject/scheduling/operations.html)
     - Asks the key questions - When to Book?
       - Dynamic
       - Complex because of dependencies
 
-1. Appointment booking Operation  (August)
-### Booking Operation Overview
+### Appointment booking Operation  (August)
 
 #### (Optional?) Hold 
 
@@ -47,12 +46,12 @@ Refer to the FHIR specification for a discussion of [FHIR operations](http://bui
   1. change overall status to "cancelled"  (no overall "declined" status - cancel implies a state transition from booked)
   1. returns the updated Appointment resource.
 
-1. Patient facing Search for Appointment (GET interaction)
-1. Define handling of other outcomes
+### Patient facing Search for Appointment (GET interaction)
+### Define handling of other outcomes
    1. End user cancels or cancel/reschedules
    1. End user amends or changes appointments
 
-Future Scope:
+### Future Scope:
 1. "Discovery Operation"
     - Asks the key questions - What Service(/specialty/provider) to Book?
         - This information is Static and is easy to prefetch
