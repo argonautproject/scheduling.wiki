@@ -1,0 +1,1 @@
+![Appointment State Diagram](https://github.com/argonautproject/scheduling/blob/master/meeting-notes/Appointment%20state%20diagram.pptx)
