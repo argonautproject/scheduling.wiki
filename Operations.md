@@ -61,7 +61,7 @@ Syntax:
 
 `GET [base]\Appointment?patient=[id]{&status=[status]&date=[date]}`
 
-For Example fetch all appointments (all statuses):
+For example, fetch all appointments (all statuses):
 
 `GET [base]\Appointment?patient=[id]`
 
