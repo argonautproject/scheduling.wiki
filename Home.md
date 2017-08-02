@@ -50,6 +50,8 @@ Support basic patient and provider access to a provider's calendar and appointme
 
 ## [Use Cases and Interaction Diagrams](Use-Cases)
 
+## [Appointment State Diagram](State-Diagram)
+
 ## [Operations](Operations)
 
 ## [Meeting Notes](Meeting-Notes)
