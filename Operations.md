@@ -46,7 +46,34 @@ Refer to the FHIR specification for a discussion of [FHIR operations](http://bui
   1. change overall status to "cancelled"  (no overall "declined" status - cancel implies a state transition from booked)
   1. returns the updated Appointment resource.
 
-### Patient facing Search for Appointment (GET interaction)
+### Patient facing Search for Appointment
+
+A patient data access search for all there appointments:
+
+required to support the:
+- patient
+- status
+- date (+ modifiers supported in us core)
+- practitioner ( discuss )
+search parameters
+
+Syntax: 
+
+`GET [base]\Appointment?patient=[id]{&status=[status]&date=[date]}`
+
+For Example fetch all appointments (all statuses):
+
+`GET [base]\Appointment?patient=[id]`
+
+fetch all booked appointments:
+
+`GET [base]\Appointment?patient=[id]&status=booked`
+
+fetch all completed appointments since January:
+
+`GET [base]\Appointment?patient=[id]&status=fulfilled&date=ge2017-01-01`
+
+
 ### Define handling of other outcomes
    1. End user cancels or cancel/reschedules
    1. End user amends or changes appointments
