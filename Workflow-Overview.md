@@ -20,5 +20,9 @@ The Argonaut Scheduling Implementation Guide defines a series of interactions wh
 
 ![argo-workflow3](https://github.com/argonautproject/scheduling/blob/master/meeting-notes/WorkFlowDiagrams/Slide4.png)
 
+
+#### [Appointment State Diagram|State-Diagram]
+
+
 (other steps to diagram: Search for booked appointments, cancel, reschedule, update or amend appointments)
  
