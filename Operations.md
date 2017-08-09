@@ -16,7 +16,7 @@ Refer to the FHIR specification for a discussion of [FHIR operations](http://bui
 - Input parameters
   1. the id of selected proposed Appointment
 - Output parameter
-  1. boolean?
+  1. Appt with updated status / boolean?
   
 ##### Server - checks if still OK to hold
  - If OK
