@@ -8,9 +8,11 @@ Refer to the FHIR specification for a discussion of [FHIR operations](http://bui
       - Dynamic
       - Complex because of dependencies
 
-### Appointment booking Operation  (August)
+### Appointment Booking
 
-#### (Optional?) Hold 
+#### Optional Hold Operation
+
+[Draft $hold operation](#.html)
 
 ##### Client: - send hold request operation
 - Input parameters
@@ -24,16 +26,29 @@ Refer to the FHIR specification for a discussion of [FHIR operations](http://bui
 - if not OK
   1. change overall status to "cancelled"  (no overall "declined" status - cancel implies a state transition from booked)
 
+Other Options: client does a REStful update using `PUT` or `PATCH`? 
 ##### End User: complete information  ( e.g. demographics, insurance, indications)
 
-#### Book
+#### Booking Operation
 
 ##### Client: - send booking request operation
 - Input parameters:
   1. the id of selected proposed Appointment
-  1. Patient information If not already present depending on scenario:
-    - for existing patient use Patient Id
-    - for new patient resource
+  1. the id(s) of Patient(s)
+    - for existing patients may need to fetch Patient ID using RESTful `GET` to the FHIR Server
+      - i.e., [US-Core Patient Search](http://hl7.org/fhir/us/core/StructureDefinition-us-core-patient.html#search)
+    - for new patients need to fetch Patient ID using RESTful `POST`  (or use the [Conditional create](http://build.fhir.org/http.html#ccreate)) to the FHIR Server
+      - see [create](http://build.fhir.org/http.html#create)
+      - Business rules: ( in Scope?)
+Registering a new patient within the system.  This operation creates a new patient resource.  The server determines if the proposed patient registration information satisfies the business requirements and if the the patient is already registered within the system.
+The payload is a [US-Core profile](http://hl7.org/fhir/us/core/StructureDefinition-us-core-patient.html) on the Patient resource that includes demographics and patient preferences.
+The FHIRServer returns an  HTTP Status codes along with the resource Id and optionally an OperationOutcome with errors, warnings or information as a result of the transaction.
+
+        In addition to the Common HTTP Status codes returned on FHIR-related errors:
+        - `201`: If the patient is newly registered  as a results of this operation 
+        - `422`: If the registration request has been rejected based on the system business rules and SHOULD be accompanied by an [OperationOutcome](http://build.fhir.org/operationoutcome.html) containing the reason why and further instructions for successfully registering the patient.
+        - `???`: The patient was previously registered (duplicate).
+
 - Output parameter:
   - updated Appointment
   
@@ -46,7 +61,11 @@ Refer to the FHIR specification for a discussion of [FHIR operations](http://bui
   1. change overall status to "cancelled"  (no overall "declined" status - cancel implies a state transition from booked)
   1. returns the updated Appointment resource.
 
+Other Options: client does a RESTful update using `PUT` or `PATCH`? 
+
 ### Patient facing Search for Appointment
+
+[Draft $book operation](#.html)
 
 A patient data access search for all there appointments:
 
