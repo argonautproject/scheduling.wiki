@@ -16,9 +16,13 @@ The Argonaut Scheduling Implementation Guide defines a series of interactions wh
 
 ![argo-workflow2](https://github.com/argonautproject/scheduling/blob/master/meeting-notes/WorkFlowDiagrams/Slide3.png)
 
-#### Appointment Booking
+#### Registering or Fetching Patient 
 
-![argo-workflow3](https://github.com/argonautproject/scheduling/blob/master/meeting-notes/WorkFlowDiagrams/Slide4.png)
+![argo-workflow3](https://github.com/argonautproject/scheduling/blob/master/meeting-notes/WorkFlowDiagrams/Slide3a.png)
+
+#### Booking
+
+![argo-workflow3](https://github.com/argonautproject/scheduling/blob/master/meeting-notes/WorkFlowDiagrams/Slide3b.png)
 
 
 #### [Appointment State Diagram](State-Diagram)
