@@ -67,7 +67,7 @@ Other Options: client does a RESTful update using `PUT` or `PATCH`?
 
 [Draft $book operation](#.html)
 
-A patient data access search for all there appointments:
+A patient data access search for all their appointments:
 
 required to support the:
 - patient
