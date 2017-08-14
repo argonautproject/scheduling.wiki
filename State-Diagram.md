@@ -4,7 +4,7 @@ Appointment State Diagram based on the [status](http://hl7.org/fhir/STU3/appoint
 
 Typical flow of statuses for an appointment from appointment availability to booking including the [Slot](http://build.fhir.org/slot.html) resource from context of the scheduling service.  (modified from the [Appointment](http://build.fhir.org/appointment.html) resource notes)
 
-|State|Activity Description (Role: Scheduler)|Slot|Appointment|
+|Diagram Key|Activity Description (Role: Scheduler)|Slot|Appointment|
 |---|---|---|---|
 ||The schedule is created/published |status = free||
 ||An appointment availability request is processed to locate available slots for all participants |status = free||
