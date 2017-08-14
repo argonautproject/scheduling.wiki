@@ -10,7 +10,7 @@ Typical flow of statuses for an appointment from appointment availability to boo
 |2|An appointment availability request is processed to locate available slots for all participants |status = free||
 |3|An appointment availability request is processed and available appointments created ||status = proposed, participant.status = needs-action|
 |4|*Optional: The hold request for an available appointment is processed and the slot status updated*|status = busy-tentative||
-|5|An appointment hold request is processed and the appointment updated ||status = pending, participant.status = needs-action|
+|5|*Optional: An appointment hold request is processed and the appointment updated* ||status = pending, participant.status = needs-action|
 |6|*Optional: The appointment hold is accepted as described – by all participants*||participant.status = tentative|
 |7|*Optional: An appointment hold request is processed and the appointment updated.*||status = pending, participant.status = tentative|
 |8|The appointment request is processed and the slot status updated |status = busy-tentative||
@@ -20,11 +20,11 @@ Typical flow of statuses for an appointment from appointment availability to boo
 |12|The appointment is confirmed as accepted by all participants |status = busy|status = booked, participant.status = accepted|
 
 
-Flow for the rejection of an appointment request by scheduler beginning from steps 6 or 9.
+Flow for the rejection of an appointment request by scheduler beginning from steps 5 or 9.
 
 |Step|Activity Description (Role: Scheduler)|Slot|Appointment|
 |---|---|---|---|
-|6 or 9|An appointment request is processed and the appointment updated ||status = pending, participant.status = needs-action|
+|5 or 9|An appointment request is processed and the appointment updated ||status = pending, participant.status = needs-action|
 |9c|Participant declines the Appointment||participant.status = declined|
 |10c|The appointment is cancelled|status = free|status = cancelled, participant.status = declined||
 
