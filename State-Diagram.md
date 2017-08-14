@@ -2,7 +2,7 @@ Appointment State Diagram based on the [status](http://hl7.org/fhir/STU3/appoint
 
 ![Appointment State Diagram](https://github.com/argonautproject/scheduling/blob/master/meeting-notes/Appt-state.png)
 
-Typical flow of statuses for an appointment from appointment availability to booking including the [Slot](http://build.fhir.org/slot.html) resource for context.  (modified from the [Appointment](http://build.fhir.org/appointment.html) resource notes)
+Typical flow of statuses for an appointment from appointment availability to booking including the [Slot](http://build.fhir.org/slot.html) resource from context of the scheduling service.  (modified from the [Appointment](http://build.fhir.org/appointment.html) resource notes)
 
 |Diagram Key|Activity Description|Slot|Appointment|
 |---|---|---|---|
