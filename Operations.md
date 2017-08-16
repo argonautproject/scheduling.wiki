@@ -12,7 +12,7 @@ Refer to the FHIR specification for a discussion of [FHIR operations](http://bui
 
 #### Optional Hold Operation
 
-[Draft $hold operation](#.html)
+[Draft $hold operation](http://build.fhir.org/ig/argonautproject/scheduling/OperationDefinition-Appointment-hold.html)
 
 ##### Client: - send hold request operation
 - Input parameters
@@ -32,6 +32,9 @@ Other Options: client does a REStful update using `PUT` or `PATCH`?
 #### Booking Operation
 
 ##### Client: - send booking request operation
+
+[Draft $book operation](http://build.fhir.org/ig/argonautproject/scheduling/OperationDefinition-Appointment-book.html)
+
 - Input parameters:
   1. the id of selected proposed Appointment
   1. the id(s) of Patient(s)
@@ -65,7 +68,7 @@ Other Options: client does a RESTful update using `PUT` or `PATCH`?
 
 ### Patient facing Search for Appointment
 
-[Draft $book operation](#.html)
+[Draft Search requirements for appointment profile](http://build.fhir.org/ig/argonautproject/scheduling/StructureDefinition-appt-output.html#search)
 
 A patient data access search for all their appointments:
 
