@@ -1,4 +1,4 @@
-## Workflow Overview 
+S## Workflow Overview 
 
 The [Argonaut Scheduling Project](#.html) is a vendor agnostic specification providing FHIR RESTful APIs and guidance for access to and booking of appointments for patients by both patient and practitioner end users. This specification is based on the [FHIR STU3 Scheduling and Appointment resources](administration-module.html#sched)  In FHIR, booking an appointment typically includes two main actors: the EHR FHIR Server and a Client Appointment App. 
 
@@ -35,6 +35,11 @@ As noted above this step can be performed here or in earlier steps prior the ava
 #### Booking
 
 ![argo-workflow3](https://github.com/argonautproject/scheduling/blob/master/meeting-notes/WorkFlowDiagrams/Slide3b.png)
+
+#### Patient Cancellation
+
+![argo-workflow3](https://github.com/argonautproject/scheduling/blob/master/meeting-notes/WorkFlowDiagrams/Slide-cancel.png)
+
 
 
 #### [Appointment State Diagram](State-Diagram)
