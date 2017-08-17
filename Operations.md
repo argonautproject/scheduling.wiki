@@ -115,9 +115,9 @@ fetch all completed appointments since January:
 - not sure what server options are ?           
 
 #### End user amends or changes appointment details
-    - Need to establish what if anything the consumer can update
-       - e.g., comments?, patient data?
-    - See [Flow for renegotiation](http://build.fhir.org/appointment.html#negotiate-flow)
+- Need to establish what if anything the consumer can update
+  - e.g., comments?, patient data?
+- See [Flow for renegotiation](http://build.fhir.org/appointment.html#negotiate-flow)
 
 
 ### Future Scope:
