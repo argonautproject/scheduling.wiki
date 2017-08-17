@@ -17,6 +17,8 @@ Refer to the FHIR specification for a discussion of [FHIR operations](http://bui
 ##### Client: - send hold request operation
 - Input parameters
   1. the id of selected proposed Appointment
+  1. Patient Id?
+  1. Comments
 - Output parameter
   1. Appt with updated status / boolean?
   
@@ -51,6 +53,8 @@ The FHIRServer returns an  HTTP Status codes along with the resource Id and opti
         - `201`: If the patient is newly registered  as a results of this operation 
         - `422`: If the registration request has been rejected based on the system business rules and SHOULD be accompanied by an [OperationOutcome](http://build.fhir.org/operationoutcome.html) containing the reason why and further instructions for successfully registering the patient.
         - `???`: The patient was previously registered (duplicate).
+
+   1. Comments
 
 - Output parameter:
   - updated Appointment
@@ -96,9 +100,27 @@ fetch all completed appointments since January:
 `GET [base]\Appointment?patient=[id]&status=fulfilled&date=ge2017-01-01`
 
 
-### Define handling of other outcomes
-   1. End user cancels or cancel/reschedules
-   1. End user amends or changes appointments
+### Define handling of other outcomes 
+#### End user cancels or cancel/reschedules
+
+- Assumptions that rescheduling is a two step process of cancelling and booking.
+
+##### Client: - send cancel request operation  (vs a RESTful update using `PUT`)
+
+- input parameter:
+    1. Appointment Id
+    1. Patient Id
+    1. Comments
+-  output parameters:
+    - Bundle updated Appointment resource and OperationOutcome
+
+##### Server - checks if still OK to book
+- not sure what server options are ?           
+
+1. End user amends or changes appointments
+    - Need to establish what if anything the consumer can update
+       - e.g., comments?
+
 
 ### Future Scope:
 1. "Discovery Operation"
