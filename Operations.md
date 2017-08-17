@@ -129,8 +129,8 @@ fetch all completed appointments since January:
         - In our initial scope, only those specialties/services based on the "simple inputs" - available times, location, specialty- will be available. Instead of a separate FHIR operation will document the need for an off-line exchange to coordinate the services/per provider (e.g. a spreadsheet)
 
 1. Additional input requirements Operation
-   - Appointment$input returns Questionnaire
-
+   - As stated above, in our initial scope, only those specialties/services based on the "simple inputs" - available times, location, specialty- will be available. Additional patient input and more advanced conflict checking which has been deferred to future scope.  Information like Insurance coverage, more patient demographic information, Chief Complaint/Indication and other details to help with identifying the available appointments.   
+   - for example an *Appointment$input operation* could precede the Appointment Availability Operation to discover what inputs are needed for the service.  This operation would return a questionnaire to be filled out by the End User and submitted with the Appointment Availability Operation.  Alternatively the Operation#find operation could return an OperationOutcome informing the client that information is needed and a questionnaire to complete for resumpiton of the Appointment Availability Operation.
 
 
 
