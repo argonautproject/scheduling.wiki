@@ -17,8 +17,6 @@ Refer to the FHIR specification for a discussion of [FHIR operations](http://bui
 ##### Client: - send hold request operation
 - Input parameters
   1. the id of selected proposed Appointment
-  1. Patient Id?
-  1. Comments
 - Output parameter
   1. Appt with updated status / boolean?
   
@@ -54,8 +52,7 @@ The FHIRServer returns an  HTTP Status codes along with the resource Id and opti
         - `422`: If the registration request has been rejected based on the system business rules and SHOULD be accompanied by an [OperationOutcome](http://build.fhir.org/operationoutcome.html) containing the reason why and further instructions for successfully registering the patient.
         - `???`: The patient was previously registered (duplicate).
 
-   1. Comments
-
+  1. Comments
 - Output parameter:
   - updated Appointment
   
