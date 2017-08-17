@@ -114,9 +114,10 @@ fetch all completed appointments since January:
 ##### Server - checks if still OK to book
 - not sure what server options are ?           
 
-1. End user amends or changes appointments
+#### End user amends or changes appointment details
     - Need to establish what if anything the consumer can update
-       - e.g., comments?
+       - e.g., comments?, patient data?
+    - See [Flow for renegotiation](http://build.fhir.org/appointment.html#negotiate-flow)
 
 
 ### Future Scope:
