@@ -6,7 +6,7 @@ The [Argonaut Scheduling Project](#.html) is a vendor agnostic specification pro
 
 ![argo-scheduling-actors](https://github.com/argonautproject/scheduling/blob/master/meeting-notes/WorkFlowDiagrams/Slide1.png)
 
-The Argonaut Scheduling Implementation Guide defines a series of interactions which cover the basic appointment creation workflow which includes discovery of available appointments, booking the appointment, booking confirmation and updates to booked appointment. It also covers Patient and Provider access to their appointments. Below is an simple overview that summarizes the [basic workflow steps](appointment.html#basic-workflow) needed to schedule an appointment.
+The Argonaut Scheduling Implementation Guide defines a series of interactions which cover the basic appointment creation workflow which includes discovery of available appointments, booking the appointment, booking confirmation and updates to booked appointment. It also covers Patient and Provider access to their appointments. Below is an simple overview that summarizes the basic workflow steps for scenario 1 and 2 needed to schedule an appointment.  Note that the steps for both scenarios are the same except for where the Registering or Fetching Patient step occurs. 
 
 ### Scenario 1 ("Patient Portal" Option)
 
