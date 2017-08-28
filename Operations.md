@@ -112,7 +112,7 @@ fetch all completed appointments since January:
 
 #### End user amends or changes appointment details
 - Need to establish what if anything the consumer can update
-- E.G>, send ammendment to comments using a RESTful [`PATCH`](http://build.fhir.org/http.html#patch) transaction (see [examples](Patch-Examples)
+- E.G, send updated comments using a RESTful [`PATCH`](http://build.fhir.org/http.html#patch) transaction (see [examples](Patch-Examples)
   - e.g., comments?, patient data? [#31](../issues/31)
 
 - See [Flow for renegotiation](http://build.fhir.org/appointment.html#negotiate-flow) [#29](../issues/29)
