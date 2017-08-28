@@ -54,30 +54,19 @@ Other Options: client does a REStful update using `PUT` or `PATCH`?
 Other Options: client does a RESTful update using `PUT` or `PATCH`? 
 
 
-### Patient Registration/lookup
+### Patient Login/Registration
 
 ##### Client: - request patient id
 - Where this step occurs in the workflow varies depending on the scenario and business use case (see [Workflow Overview](Workflow-Overview))
-  - Options:
-    - Open scheduling - right before booking
-    - Patient portal - patient login or before appointment availability operation as part of a future input gathering step (see below)
-- for existing patients may need to fetch Patient ID using RESTful `GET` to the FHIR Server
-  - i.e., [US-Core Patient Search](http://hl7.org/fhir/us/core/StructureDefinition-us-core-patient.html#search)
-- for new patients need to fetch Patient ID using RESTful `POST`  (or use the [Conditional create](http://build.fhir.org/http.html#ccreate)) to the FHIR Server
-  - see [create](http://build.fhir.org/http.html#create)
+  - Scenario-1 (Patient portal): 
+  Patient is known since logging in with *Smart on FHIR*/Oauth and there is no need to register the patient. The login occurs before appointment availability operation.
+  - Scenario-2 (Open scheduling) - At time of booking, a new patient will need to be registered or an existing patient fetched using the RESTful `POST` operation. The server SHOULD perform a conditional create as is documented below.
 
-##### Server - look up patient or check if OK to register new patient
-  - Business rules: (in Scope?)
-Registering a new patient within the system.  This operation creates a new patient resource.  The server determines if the proposed patient registration information satisfies the business requirements and if the the patient is already registered within the system.
-The payload is a [US-Core profile](http://hl7.org/fhir/us/core/StructureDefinition-us-core-patient.html) on the Patient resource that includes demographics and patient preferences.
-The FHIRServer returns an  HTTP Status codes along with the resource Id and optionally an OperationOutcome with errors, warnings or information as a result of the transaction.
-
-    In addition to the Common HTTP Status codes returned on FHIR-related errors:
-    - `201`: If the patient is newly registered  as a results of this operation 
-    - `422`: If the registration request has been rejected based on the system business rules and SHOULD be accompanied by an [OperationOutcome](http://build.fhir.org/operationoutcome.html) containing the reason why and further instructions for successfully registering the patient.
-    - `???`: The patient was previously registered (duplicate).
-
-    (or use the [Conditional create](http://build.fhir.org/http.html#ccreate))
+##### Server - Conditionally create a new patient in response to a RESTful `POST` operation.
+- This operation creates a new patient resource if the patient resource does not already exist in the system
+- If the the patient is already registered within the system. The existing patient resource is returned.
+- The payload is a [US-Core profile](http://hl7.org/fhir/us/core/StructureDefinition-us-core-patient.html) on the Patient resource that includes demographics and patient preferences.
+- The server behavior is the same as described for [Conditional create](http://build.fhir.org/http.html#ccreate), **however, the client will not supply a FHIR search query using an HL7 defined extension header "If-None-Exist" in the `POST` transaction as described in the specification**.
 
 
 ### Patient facing Search for Appointment
