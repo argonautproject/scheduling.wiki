@@ -59,7 +59,7 @@ Other Options: client does a RESTful update using `PUT` or `PATCH`?
 ##### Client: - request patient id
 - Where this step occurs in the workflow varies depending on the scenario and business use case (see [Workflow Overview](Workflow-Overview))
   - Scenario-1 (Patient portal): 
-  Patient is known since logging in with *Smart on FHIR*/Oauth and there is no need to register the patient. The login occurs before appointment availability operation.
+  Patient is known since logging in with *Smart on FHIR*/Oauth and there is no need to register the patient. The login occurs before the appointment availability operation.
   - Scenario-2 (Open scheduling) - At time of booking, a new patient will need to be registered or an existing patient fetched using the RESTful `POST` operation. The server SHOULD perform a conditional create as is documented below.
 
 ##### Server - Conditionally create a new patient in response to a RESTful `POST` operation.
