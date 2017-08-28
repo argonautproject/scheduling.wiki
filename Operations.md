@@ -101,7 +101,7 @@ fetch all completed appointments since January:
 
 - Assumption is that rescheduling is a two step process of cancelling and booking.
 
-##### Client: - send cancel request using a RESTful [`PATCH`](http://build.fhir.org/http.html#patch) transaction (see [examples](patch-examples))
+##### Client: - send cancel request using a RESTful [`PATCH`](http://build.fhir.org/http.html#patch) transaction (see [examples](Patch-Examples))
 -  optional input parameter:
 
     1. add or update comment  *(discuss)
