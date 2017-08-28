@@ -26,7 +26,6 @@ Refer to the FHIR specification for a discussion of [FHIR operations](http://bui
 - if not OK
   1. change overall status to "cancelled"  (no overall "declined" status - cancel implies a state transition from booked)
 
-Other Options: client does a REStful update using `PUT` or `PATCH`? 
 ##### End User: complete information  ( e.g. demographics, insurance, indications)
 
 #### Booking Operation
@@ -50,9 +49,6 @@ Other Options: client does a REStful update using `PUT` or `PATCH`?
 - if not OK
   1. change overall status to "cancelled"  (no overall "declined" status - cancel implies a state transition from booked)
   1. returns the updated Appointment resource.
-
-Other Options: client does a RESTful update using `PUT` or `PATCH`? 
-
 
 ### Patient Login/Registration
 
