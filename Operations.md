@@ -96,27 +96,24 @@ fetch all completed appointments since January:
 
 
 ### Define handling of other outcomes 
+
 #### End user cancels or cancel/reschedules
 
-- Assumptions that rescheduling is a two step process of cancelling and booking.
+- Assumption is that rescheduling is a two step process of cancelling and booking.
 
-##### Client: - send cancel request operation  (vs a RESTful update using `PUT`)
+##### Client: - send cancel request using a RESTful [`PATCH`](http://build.fhir.org/http.html#patch) transaction (see [examples](patch-examples))
+-  optional input parameter:
 
-- input parameter:
-    1. Appointment Id
-    1. Patient Id
-    1. Comments
--  output parameters:
-    - Bundle updated Appointment resource and OperationOutcome
+    1. add or update comment  *(discuss)
 
-##### Server - checks if still OK to book
-- not sure what server options are ?           
+##### Server - checks if still OK to cancel
+- not sure what server options are - discuss?  
+  - fees etc?         
 
 #### End user amends or changes appointment details
 - Need to establish what if anything the consumer can update
   - e.g., comments?, patient data?
 - See [Flow for renegotiation](http://build.fhir.org/appointment.html#negotiate-flow)
-
 
 ### Future Scope:
 1. "Discovery Operation"
