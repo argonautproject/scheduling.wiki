@@ -115,7 +115,7 @@ fetch all completed appointments since January:
 - E.G>, send ammendment to comments using a RESTful [`PATCH`](http://build.fhir.org/http.html#patch) transaction (see [examples](Patch-Examples)
   - e.g., comments?, patient data? [#31](../issues/31)
 
-- See [Flow for renegotiation](http://build.fhir.org/appointment.html#negotiate-flow)
+- See [Flow for renegotiation](http://build.fhir.org/appointment.html#negotiate-flow) [#29](../issues/29)
 
 ### Future Scope:
 1. "Discovery Operation"
