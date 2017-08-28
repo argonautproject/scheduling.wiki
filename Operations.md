@@ -107,12 +107,14 @@ fetch all completed appointments since January:
     1. add or update comment  *(discuss)
 
 ##### Server - checks if still OK to cancel
-- not sure what server options are - discuss?  
+- not sure what server options are - discuss?  [#30](../issues/30)
   - fees etc?         
 
 #### End user amends or changes appointment details
 - Need to establish what if anything the consumer can update
-  - e.g., comments?, patient data?
+- E.G>, send ammendment to comments using a RESTful [`PATCH`](http://build.fhir.org/http.html#patch) transaction (see [examples](Patch-Examples)
+  - e.g., comments?, patient data? [#31](../issues/31)
+
 - See [Flow for renegotiation](http://build.fhir.org/appointment.html#negotiate-flow)
 
 ### Future Scope:
