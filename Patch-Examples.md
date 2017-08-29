@@ -75,7 +75,8 @@ Target Appointment:
      <?xml version="1.0" encoding="UTF-8"?>
      <diff>
        <replace sel="Appointment/status/@value">cancelled</replace>
-       <add sel="Appointment/participant" pos="before"><comment value="cancelled because I'm feeling better"></replace>
+       <add sel="Appointment/participant[0]" pos="before"><comment value="cancelled because I'm feeling 
+       better"/></add>
      </diff>
 
 Resulting cancelled Appointment:
@@ -93,7 +94,7 @@ Resulting cancelled Appointment:
        <status value="cancelled"/>
        <serviceType>
       ...snip...
-      <comment value="cancelled because I'm feeling better"
+      <comment value="cancelled because I'm feeling better"/>
       "serviceType."/>
       ...snip...
 
@@ -121,7 +122,7 @@ Target Appointment:
 `PATCH [Base]/Appointment/[id]`
 
          **payload**
-         
+         <?xml version="1.0" encoding="UTF-8"?>
          <Parameters xmlns="http://hl7.org/fhir">
            <parameter>
              <name value="operation"/>
