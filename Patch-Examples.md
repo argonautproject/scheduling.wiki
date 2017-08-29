@@ -73,7 +73,7 @@ Target Appointment:
      **payload**
      
      <?xml version="1.0" encoding="UTF-8"?>
-     <diff>
+     <diff xmlns="http://hl7.org/fhir">
        <replace sel="Appointment/status/@value">cancelled</replace>
        <add sel="Appointment/participant[0]" pos="before"><comment value="cancelled because I'm feeling 
        better"/></add>
