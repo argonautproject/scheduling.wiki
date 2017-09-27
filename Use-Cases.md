@@ -36,8 +36,6 @@ Assumptions:
     Patient: Bruce just moved to the area, has a rash.  He wants to set up an appointment with Dr X as soon as 
              possible (within a week or so)
 
-In Scenario 2a and 2b we have introduced the complexities of a new patient and a consumer facing 3rd party application to schedule the appointment.  This scenario 2b is the same as 2a except a Service or Specialty instead of a specific Provider is being scheduled. (Note: need to determine if in context of 'prefetching' this is scenario is needed as it  may overlap with 2b
-
 ##### Scenario 2b. Patient Discovers and Schedules a Service without being in a health system
 
     Patient: Bruce just moved to the area, has a rash.  He wants to set up an appointment with a local 
