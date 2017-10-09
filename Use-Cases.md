@@ -52,7 +52,8 @@ Assumptions:
     - http://docs.smarthealthit.org/authorization/
     - The authorized App does availability search without Server having to “know” the patient.
     - A “patient level authorization” step is required at some point in the workflow in order to create a new account and complete the appointment. ( the technical details for this are out of scope for this project  -i.e., we won’t detail this step but put in as a placeholder)
-- The application "prefetches" available appointments from the EHR.  
+- The application **MAY** "pre-fetch" available appointments from the EHR.
+  -  See [Pre-Fetch Notes](Pre_Fetch_Notes) exploring pre-fetching using FHIR Subscriptions in a "pub-sub" model
 - Alternate workflows are not considered for the initial scope.
 
 [Workflow Overview](Workflow-Overview)
