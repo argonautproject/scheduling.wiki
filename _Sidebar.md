@@ -18,6 +18,7 @@
 ### Phases
 - Phase 1
   - [Use Cases](Use-Cases)
+    - [Pre Fetch Notes)(Pre_Fetch_Notes)
   - [Workflow Overview](Workflow-Overview)
   - [Operations](Operations)
 - Phase 2
