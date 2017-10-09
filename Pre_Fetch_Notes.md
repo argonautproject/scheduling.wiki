@@ -10,7 +10,10 @@
 
 1. Is the sub hot (the client application will get current availability matching the sub) or cold (the sub will only send newly stuff to the client)?
    - FHIR Subscriptions are “cold” – the value is in publishing when things change...
-   - This implies that the new subscribers will need to do a search operation to “backfill” availability... i.e.,:
+   - This implies that the new subscribers will need to do a search operation to “backfill” availability... 
+     - Need to weigh pub-sub against sticking to search and adding an `updatedSince` parameter to freshen up prior search results.
+
+i.e.,:
 
 |Step Number|Description|Part of pub-sub?|
 |---|---|---|
@@ -18,8 +21,7 @@
 |2.|Appt application subscribes to Scheduler to hear about new availability|YES|
 |3.|Scheduler publishes available appointments as they become available|YES|
 |4.|Appt application consumes available appointments and present to End User|YES|
-
-    - Need to weigh pub-sub against sticking to search and adding an updatedSince parameter to freshen up prior results
+     
 
 2. Slots v Appts?
    - Slots:
