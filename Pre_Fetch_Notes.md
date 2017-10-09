@@ -1,0 +1,41 @@
+### Context
+
+- Open-Scheduling using 3rd Party App where data for available appointments are gathered in advance of end user login
+
+- Other Scenarios where Pre-Fetch is *not* in scope
+   - “Patient-Portal”
+   - Open-Scheduling using 3rd Party App where available appointments are determined in real-time.
+
+### Issues
+
+1. Is the sub hot (the client application will get current availability matching the sub) or cold (the sub will only send new stuff to the client)?
+   - FHIR Subscriptions are “cold” – the value is in publishing when things change...
+     i.e.,
+
+|Step Number|Description|Part of pub-sub?|
+|---|---|---|
+|1.|Appt application queries Scheduler for existing availability|NO|
+|2.|Appt application subscribes to Scheduler to hear about new availability|YES|
+|3.|Scheduler publishes available appointments as they become available|YES|
+|4.|Appt application consumes available appointments and present to End User|YES|
+
+2. Slots v Appts?
+   - Pros:
+     1. Better to update since slots are simpler: a fixed definition and only the statuses needs to be updated.  
+     1. The client in the pre-fetch model knows nothing about the patient and other considerations during the search transaction, so the server is unable to assemble slots into transient potential appointments (except in the simplest cases).
+   - Cons:
+     1.  The client will need to assemble Appts from slots and therefore and the servers will need to provide as much server-side knowledge of the static slots and other business rules required to construct valid appointments.  - Currently this logic or how to share it is not in scope for this project.
+1. How does the publisher revoke the subscriber?
+   - See [Managing Subscriptions and Errors](https://www.hl7.org/fhir/subscription.html#errors)
+   - how the subscriber is notified is TBD.
+1. How does the publisher communicates availability changes
+1. Expiration of data?
+1. Authentication?
+   - The current spec supports optional payload in the notification
+     - If only notification and no payload then the data could -  through the REST API -  consolidate authorization and authentication logic.
+   - discuss
+1. Subscription mechanisms?
+   - See [Channels](https://www.hl7.org/fhir/subscription.html#Channels)
+
+
+
