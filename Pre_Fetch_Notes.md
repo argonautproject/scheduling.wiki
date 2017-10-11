@@ -30,21 +30,22 @@ i.e.,:
 
     1. Better to update since slots are simpler: a fixed definition and only the statuses needs to be updated.
 
-        e.g.,:
-        <?xml version="1.0" encoding="UTF-8"?><Subscription xmlns="http://hl7.org/fhir">
-         <status value="requested"/>
-         <end value="2017-10-20T00:00:00Z"/>
-         <reason value="Test out subscription for new slots"/>
-         <criteria value="Slot?status=free"/>
-         <channel>
-           <type value="sms"/>
-           <endpoint value="tel:+17072272608"/>
-         </channel>
-         <tag>
-           <system value="http://example.org/fhir/cs/internal"/>
-           <code value="new slots"/>
-         </tag>
-        </Subscription>
+       e.g., criteria = simple search for code status:
+
+          <?xml version="1.0" encoding="UTF-8"?><Subscription xmlns="http://hl7.org/fhir">
+           <status value="requested"/>
+           <end value="2017-10-20T00:00:00Z"/>
+           <reason value="Test out subscription for new slots"/>
+           <criteria value="Slot?status=free"/>
+           <channel>
+             <type value="sms"/>
+             <endpoint value="tel:+17072272608"/>
+           </channel>
+           <tag>
+             <system value="http://example.org/fhir/cs/internal"/>
+             <code value="new slots"/>
+           </tag>
+          </Subscription>
  
      1. The client in the pre-fetch model knows nothing about the patient and other considerations during the search transaction, so the server is unable to assemble slots into transient potential appointments (except in the simplest cases).
 
