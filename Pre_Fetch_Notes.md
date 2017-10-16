@@ -21,8 +21,14 @@ i.e.,:
 |2.|Appt application subscribes to Scheduler to hear about new availability|YES|
 |3.|Scheduler publishes available appointments as they become available|YES|
 |4.|Appt application consumes available appointments and present to End User|YES|
-     
 
+2. Event based vs Search based Criteria
+
+  - See the [Sept Subscriptions Connectathon](http://wiki.hl7.org/index.php?title=201709_FHIR_Subscriptions) for details on event based triggering for pub-sub in FHIR
+    - Search based - a FHIR search expression  ( e.g. `Slot?status=free`)
+    - Event based - a real world event (e.g. a bunch of new slots opened up)
+      - current approach is an extension referencing the draft [EventDefintion](http://build.fhir.org/eventdefinition.html) resource
+      - can define own extension?
 2. Slots v Appts?
    - Slots:
 
