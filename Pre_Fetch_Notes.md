@@ -62,7 +62,7 @@ i.e.,:
 1. Authentication?
    - The current spec supports optional payload in the notification
      - If only notification and no payload then the data could -  through the REST API -  consolidate authorization and authentication logic.
-   - discuss:
+   - discuss which channels to support and options for each:
      - sms: no security
      - email: security by direct, or none. For direct, there's nothing to say in the subscription resource
      - message: what security applies depends on the delivery method. We describe a HTTP post method, but indicate that MLLP, MQ series etc could be used. All these have different tokens
