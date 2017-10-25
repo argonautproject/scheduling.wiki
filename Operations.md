@@ -104,7 +104,7 @@ fetch all completed appointments since January:
 ##### Client: - send cancel request using a RESTful [`PATCH`](http://build.fhir.org/http.html#patch) transaction (see [examples](Patch-Examples))
 -  optional input parameter:
 
-    1. add or update comment  *(discuss)[#32](../issues/34)
+    1. cancel reason code or string  *(discuss)[#32](../issues/34)
 
 ##### Server - checks if still OK to cancel
 - not sure what server options are - discuss?  [#30](../issues/30)
