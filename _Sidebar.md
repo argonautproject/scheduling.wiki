@@ -20,6 +20,7 @@
   - [Use Cases](Use-Cases)
     - [Pre-Fetch Notes](Pre_Fetch_Notes)
   - [Workflow Overview](Workflow-Overview)
+    - [Pre-Fetch Draft](Pre_Fetch_WF)
   - [Operations](Operations)
 - Phase 2
   - [Use Cases](Use-CasesP2)
