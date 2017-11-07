@@ -22,7 +22,7 @@
 
 #### Option 3: Subscribe for updated slots
 
-![Share Business Rules](https://github.com/argonautproject/scheduling/blob/master/meeting-notes/WorkFlowDiagramsNew/Slide09.png)
+![Share Business Rules](https://github.com/argonautproject/scheduling/blob/master/meeting-notes/WorkFlowDiagramsNew/Slide16.png)
 
 
 -----
