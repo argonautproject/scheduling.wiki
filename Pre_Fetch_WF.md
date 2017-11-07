@@ -1,9 +1,5 @@
 ### Scenario 3 ("Pre-Fetch" Option)
 
-#### Share Business Rules
-
-
-
 
 ##### Share Business Rules
 
