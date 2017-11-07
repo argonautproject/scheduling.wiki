@@ -25,7 +25,7 @@
 
 ![Share Business Rules](https://github.com/argonautproject/scheduling/blob/master/meeting-notes/WorkFlowDiagramsNew/Slide12.png)
 
-##### Booking the Appointment (Optional)
+##### Booking the Appointment
 
 ![Share Business Rules](https://github.com/argonautproject/scheduling/blob/master/meeting-notes/WorkFlowDiagramsNew/Slide13.png)
 
