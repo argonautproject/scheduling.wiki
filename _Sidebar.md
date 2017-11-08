@@ -23,7 +23,7 @@
     - [Pre-Fetch Draft](Pre_Fetch_WF)
   - [Operations](Operations)
 - Phase 2
-  - [Use Cases](Practioner-Scheduling-Use-Cases)
+  - [Use Cases](Provider-Scheduling-Use-Cases)
   - [Workflow Overview](Workflow-Overview)
   - [Operations](OperationsP2)
 - Future
