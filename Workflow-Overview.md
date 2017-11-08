@@ -13,7 +13,7 @@ The Argonaut Scheduling Implementation Guide defines a series of interactions wh
 
 #### Patient Login ("Patient Portal" Option)
 
-Register or Fetch Patient ID : This step include providing basic demographic information and may include coverage information as well.  Additional patient input and more advanced conflict checking which has been deferred to future scope.
+Fetch Patient ID : This step may include confirmation of basic demographic and coverage information as well.  Additional patient input and more advanced conflict checking which has been deferred to future scope.
 
 ![argo-workflow3](https://github.com/argonautproject/scheduling/blob/master/meeting-notes/WorkFlowDiagrams/Slide3a.png)
 
