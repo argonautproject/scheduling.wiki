@@ -13,12 +13,10 @@ The Argonaut Scheduling Implementation Guide defines a series of interactions wh
 
 #### Patient Login ("Patient Portal" Option)
 
-The [Registering or Fetching Patient](#registering-or-fetching-patient-open-scheduling-option)
+Register or Fetch Patient ID : This step include providing basic demographic information and may include coverage information as well.  Additional patient input and more advanced conflict checking which has been deferred to future scope.
 
 ![argo-workflow3](https://github.com/argonautproject/scheduling/blob/master/meeting-notes/WorkFlowDiagrams/Slide3a.png)
 
-    Future Scope: Additional patient input and more advanced conflict checking which has been deferred to future
-    scope.
 
 #### Appointment Availability Discovery and Search
 
