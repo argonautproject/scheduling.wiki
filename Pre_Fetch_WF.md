@@ -16,9 +16,14 @@
 
 ![Share Business Rules](https://github.com/argonautproject/scheduling/blob/master/meeting-notes/WorkFlowDiagramsNew/Slide09.png)
 
--->
+
 
 #### Option 2: Poll for updated slots
+
+-->
+
+#### Poll for updated slots
+
 
 ![Share Business Rules](https://github.com/argonautproject/scheduling/blob/master/meeting-notes/WorkFlowDiagramsNew/Slide15.png)
 
