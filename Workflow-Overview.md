@@ -54,7 +54,9 @@ This step may be needed to allow the end-user to complete some additional steps 
 
 ![argo-workflow2](https://github.com/argonautproject/scheduling/blob/master/meeting-notes/WorkFlowDiagrams/Slide3.png)
 
-#### Registering or Fetching Patient
+#### Registering or Fetching Patient 
+
+This step may include confirmation of basic coverage information as well.  
 
 ![argo-workflow3](https://github.com/argonautproject/scheduling/blob/master/meeting-notes/WorkFlowDiagrams/Slide3a.png)
 
