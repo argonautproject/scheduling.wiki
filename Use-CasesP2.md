@@ -1,7 +1,7 @@
 ## Provider Based Scheduling: Scenarios(1-3)
 
 
-### Scenario 1 (Dermatology referral):
+#### Scenario 1 (Dermatology referral):
 
 Summary:Provider schedules an appointment with a provider on behalf of patient
 
