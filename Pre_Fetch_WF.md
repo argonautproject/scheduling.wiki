@@ -9,24 +9,37 @@
 
 ![Share Business Rules](https://github.com/argonautproject/scheduling/blob/master/meeting-notes/WorkFlowDiagramsNew/Slide14.png)
 
+<!-- 
 ----
 
 #### Option 1: Poll for open slots
 
 ![Share Business Rules](https://github.com/argonautproject/scheduling/blob/master/meeting-notes/WorkFlowDiagramsNew/Slide09.png)
 
+-->
+
 #### Option 2: Poll for updated slots
 
 ![Share Business Rules](https://github.com/argonautproject/scheduling/blob/master/meeting-notes/WorkFlowDiagramsNew/Slide15.png)
 
+<!--
 
 #### Option 3: Subscribe for updated slots
 
 ![Share Business Rules](https://github.com/argonautproject/scheduling/blob/master/meeting-notes/WorkFlowDiagramsNew/Slide16.png)
 
+#### Option 4: Messaging of updated slots
+
+trigger event new/deleted/updated slots
+which gives a constant stream of messages
+
+Server perspective:
+
+Benefit - don't have to set up the subscription.
+Downsides - fhir messaging support
 
 -----
-
+-->
 ##### Appointment Availability Discovery and Search
 
 ![Share Business Rules](https://github.com/argonautproject/scheduling/blob/master/meeting-notes/WorkFlowDiagramsNew/Slide10.png)
