@@ -69,16 +69,14 @@ Patient is known since logging in with *Smart on FHIR*/Oauth and there is no nee
 
     (discuss)[#47](../issues/47)
 
-- Scenario-2 (Open scheduling) - At time of booking, a new patient will need to be registered or an existing patient fetched using the RESTful `POST` operation. The server SHOULD perform a conditional create as is documented below.
+- Scenario-2 (Open scheduling) - At time of booking, a new patient will need to be registered or an existing patient fetched using the RESTful `POST` operation. If needed, the Coverage Resource is created after the Patient Resource.  The server SHOULD perform a conditional create for these interactions as is documented below.
 
 ##### Server - Conditionally create a new patient in response to a RESTful `POST` operation.
 - This operation creates a new patient resource if the patient resource does not already exist in the system
 - If the the patient is already registered within the system. The existing patient resource is returned.
 - The payload is a [US-Core profile](http://hl7.org/fhir/us/core/StructureDefinition-us-core-patient.html) on the Patient resource that includes demographics and patient preferences.
 - The server behavior is the same as described for [Conditional create](http://build.fhir.org/http.html#ccreate), **however, the client will not supply a FHIR search query using an HL7 defined extension header "If-None-Exist" in the `POST` transaction as described in the specification**.
-- If needed, the Coverage Resource is created after the the Patient Resource using the [update](http://build.fhir.org/http.html#update) interaction to create or update the existing information as follows:
 
-     `PUT [base]/Coverage/[id]`
 ### Patient facing Search for Appointment
 
 [Draft Search requirements for appointment profile](http://build.fhir.org/ig/argonautproject/scheduling/StructureDefinition-appt-output.html#search)
