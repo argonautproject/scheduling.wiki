@@ -3,12 +3,9 @@
 
 #### Scenario 1 (Dermatology referral):
 
-Summary:Provider schedules an appointment with a provider on behalf of patient
+Summary: Provider schedules an appointment with a provider on behalf of patient
 
 Patient Y sees Doctor Z his PCP for a rash. After examining the patient, Doctor Z wants to Patient Y to see a Dermatologist.  The clinic staff schedule Patient Y to see Doctor D for a derm consult. (alternative: Hospital schedules discharge follow-up with PCP)
-
-
-Note: Keeping service separate from referral scenarios since operations will require different things (like what?)
 
 #### Scenario 2 (Imaging referral):
 
