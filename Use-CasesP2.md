@@ -15,11 +15,9 @@ Patient Y see Doctor X for a sore back. After examining the patient Doctor X rec
 
 #### Scenario 3 (follow-up appointment):
 
-Summary: Provider schedules an follow-up appointment with same provider on behalf of patient 
+Summary: Provider schedules an follow-up appointment with same provider on behalf of patient.  This is a low priority use case since its is typically done by in-practice software therefore no need for an interoperability specification.
 
 Patient Y sees Doctor Z for a rash. After examining and prescribing the appropriate treatment plan, Doctor Z wants to see Patient Y in two weeks for a follow-up visit to evaluate the response to treatment.  The clinic staff schedule Patient Y for a follow-up office call.
-
-Low priority: This is typically done by in-practice software therefore no need for interoperability specification
 
 ##### Assumptions:
 
