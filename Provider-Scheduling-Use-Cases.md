@@ -65,25 +65,25 @@ C = Doctor D's = FHIR Server
 
 1. End user searches for available appointments
 
--  Use the [Appointment Availability Search Operation](http://build.fhir.org/ig/argonautproject/scheduling/operations.html)
+   -  Use the [Appointment Availability Search Operation](http://build.fhir.org/ig/argonautproject/scheduling/operations.html)
    - Same operation used for patient scheduling
 
-2. End user selects from available appointments
+1. End user selects from available appointments
 
-- Provider selects on behalf of patient
-- Patient instruct provider which appointment they want.
-- $hold and $book operations same as used for patient scheduling
+   - Provider selects on behalf of patient
+   - Patient instruct provider which appointment they want.
+   - $hold and $book operations same as used for patient scheduling
 
-step 3: exchange patient information
+1. exchange patient information
 
--  medical information
-  - ccda exchange
-    - document 
-    - transactions out of scope - future
--  patient registration
-  - existing patient see patient match step
-  - new patient registration prior to booking
-- coverage - optional
+   -  medical information
+      - ccda exchange
+         - document this 
+         - transactions out of scope - future
+   -  patient registration
+       - existing patient see patient match step
+       - new patient registration prior to booking
+   - coverage - optional
 
 
 
