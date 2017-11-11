@@ -56,26 +56,26 @@ Refer to the FHIR specification for a discussion of [FHIR operations](http://bui
 - Where this step occurs in the workflow varies depending on the scenario and business use case (see [Workflow Overview](Workflow-Overview))
 - Scenario-1 (Patient portal): 
 Patient is known since logging in with *Smart on FHIR*/Oauth and there is no need to register the patient. The login occurs before the appointment availability operation. However, the server may allow for [updates](http://build.fhir.org/http.html#update) to the basic demographic and insurance information. 
-   - The interactions to update demographic and coverage data is outside the scope of this specification. (discuss)[#47](../issues/47)
-  - To update the existing insurance information, the FHIR Server provides the Client with resource ids or business identifiers for both the Patient and Coverage resource.  The [Argonaut Coverage Profile](http://build.fhir.org/ig/argonautproject/scheduling/StructureDefinition-argo-coverage.html) is used by the  Client application to update the existing Coverage with the new information as shown:
+   - The interactions to update demographic is outside the scope of this specification.x
+   - To update the existing insurance information, The [Argonaut Coverage Profile](http://build.fhir.org/ig/argonautproject/scheduling/StructureDefinition-argo-coverage.html) is used by the  Client application to update the existing Coverage with the new information as shown:
 
       `PUT [base]/Coverage/[id]`
-      
-       or 
-       
-      `PATCH base]/Coverage/[id]`
-      
-      or out of scope
 
-    (discuss)[#47](../issues/47)
+       Note that the server MAY reject certain updates to the coverage information (for example, type of coverage) and SHOULD return an OperationOutcome explaining the reason.[Issue #47](../issues/47)
 
-- Scenario-2 (Open scheduling) - At time of booking, a new patient will need to be registered or an existing patient fetched using the RESTful `POST` operation. If needed, the Coverage Resource is created after the Patient Resource.  The server SHOULD perform a conditional create for these interactions as is documented below.
+- Scenario-2 (Open scheduling) - At time of booking, a new patient will need to be registered or an existing patient fetched.  The server SHOULD perform a conditional create for these interactions as is documented below.
 
-##### Server - Conditionally create a new patient in response to a RESTful `POST` operation.
-- This operation creates a new patient resource if the patient resource does not already exist in the system
-- If the the patient is already registered within the system. The existing patient resource is returned.
-- The payload is a [US-Core profile](http://hl7.org/fhir/us/core/StructureDefinition-us-core-patient.html) on the Patient resource that includes demographics and patient preferences.
-- The server behavior is the same as described for [Conditional create](http://build.fhir.org/http.html#ccreate), **however, the client will not supply a FHIR search query using an HL7 defined extension header "If-None-Exist" in the `POST` transaction as described in the specification**.
+  Server - Conditionally create a new patient in response to a RESTful `POST` operation.
+  - This operation creates a new patient resource if the patient resource does not already exist in the system
+  - If the the patient is already registered within the system. The existing patient resource is returned.
+  - The payload is a [US-Core profile](http://hl7.org/fhir/us/core/StructureDefinition-us-core-patient.html) on the Patient resource that includes demographics and patient preferences.
+  - The server behavior is the same as described for [Conditional create](http://build.fhir.org/http.html#ccreate), **however, the client will not supply a FHIR search query using an HL7 defined extension header "If-None-Exist" in the `POST` transaction as described in the specification**.
+
+  After fetching the Patient resource Id,  the Client application may create or update existing insurance coverage information using the [Argonaut Coverage Profile](http://hl7.org/fhir/us/core/StructureDefinition-us-core-patient.html) as shown:
+
+   `PUT [base]/Coverage/[id]`
+
+    Note that the server MAY reject certain updates to the coverage information (for example, type of coverage) and SHOULD return an OperationOutcome explaining the reason.[Issue #47](../issues/47)
 
 ### Patient facing Search for Appointment
 
