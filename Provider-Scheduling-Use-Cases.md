@@ -55,23 +55,37 @@ A = Patient
 B = Doctor Z's = 3rd Party Client
 C = Doctor D's = FHIR Server
 
-step 1: Availability search
+1. Patient Match
 
-- same as Patient $find Operation ?
+   - Optional Step
+   - Fetch Patient ID(s) from other systems
+   - Prevent overlapping appointments since Scheduler may not be aware
 
-step 2: Select Appt
+   Use $match operation as described in the [FHIR Specification](http://build.fhir.org/patient-operations.html#8.1.18.1)
 
-- same Patient $hold and $book ?
-- who is decider? Patient vs Provider based on context (Is patient at front desk when making appt)
+1. End user searches for available appointments
+
+-  Use the [Appointment Availability Search Operation](http://build.fhir.org/ig/argonautproject/scheduling/operations.html)
+   - Same operation used for patient scheduling
+
+2. End user selects from available appointments
+
+- Provider selects on behalf of patient
+- Patient instruct provider which appointment they want.
+- $hold and $book operations same as used for patient scheduling
 
 step 3: exchange patient information
 
-- ccda exchange
-- registration
-- coverage
-- how is this different than existing WF
+-  medical information
+  - ccda exchange
+    - document 
+    - transactions out of scope - future
+-  patient registration
+  - existing patient see patient match step
+  - new patient registration prior to booking
+- coverage - optional
 
-What is missing?
+
 
 
 
