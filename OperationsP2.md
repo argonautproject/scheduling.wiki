@@ -1,42 +1,13 @@
-### Provider facing Search for Patient's Appointments
+### Provider facing Search for Appointments
 
-(same as for Patient)
 
 [Draft Search requirements for appointment profile](http://build.fhir.org/ig/argonautproject/scheduling/StructureDefinition-appt-output.html#search)
 
-A Provider data access search for all of a patients appointments:
+A Provider data access search for all of her appointments and all of a patient's appointments:
+
 
 required to support the:
 - patient
-- status
-- date (+ modifiers supported in us core)
-- practitioner ( discuss )
-search parameters
-
-Syntax: 
-
-`GET [base]\Appointment?patient=[id]{&status=[status]&date=[date]}`
-
-For example, fetch all appointments (all statuses):
-
-`GET [base]\Appointment?patient=[id]`
-
-fetch all booked appointments:
-
-`GET [base]\Appointment?patient=[id]&status=booked`
-
-fetch all completed appointments since January:
-
-`GET [base]\Appointment?patient=[id]&status=fulfilled&date=ge2017-01-01`
-
-### Provider facing Search for all her Appointments
-
-
-[Draft Search requirements for appointment profile](http://build.fhir.org/ig/argonautproject/scheduling/StructureDefinition-appt-output.html#search)
-
-A Provider data access search for all of her appointments:
-
-required to support the:
 - status
 - date (+ modifiers supported in us core)
 - practitioner
@@ -57,5 +28,17 @@ fetch all open appointments:
 fetch all completed appointments since October:
 
 `GET [base]\Appointment?practitioner=[id]&status=fulfilled&date=ge2017-10-01`
+
+fetch all completed appointments for a patient since October:
+
+`GET [base]\Appointment?practitioner=[id]&patient=[id]&status=fulfilled&date=ge2017-10-01`
+
+(see the patient facing search for additional examples)
+
+Questions:
+
+Support for multiple patients and practitioners (e.g. [id1, id2, id3])
+
+More Useful to search provider Schedule?
 
 
